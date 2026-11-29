@@ -2569,6 +2569,37 @@
 <https://github.com/john1hsu/aws-graph/id/aws-billing-and-cost-management> <https://github.com/john1hsu/aws-graph/ontology#securedBy> <https://github.com/john1hsu/aws-graph/id/aws-iam> .
 <https://github.com/john1hsu/aws-graph/id/aws-billing-and-cost-management> <https://github.com/john1hsu/aws-graph/ontology#status> "current" .
 <https://github.com/john1hsu/aws-graph/id/aws-billing-and-cost-management> <https://github.com/john1hsu/aws-graph/ontology#verifiedOn> "2026-11-16" .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <http://purl.org/dc/terms/created> "2026-11-29" .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Service> .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <http://www.w3.org/2000/01/rdf-schema#label> "AWS Billing Conductor" .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <http://www.w3.org/2004/02/skos/core#altLabel> "ABC" .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <http://www.w3.org/2004/02/skos/core#altLabel> "AWS ABC" .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <http://www.w3.org/2004/02/skos/core#altLabel> "Billing Conductor" .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/aws-graph/id/aws-billing-and-cost-management> .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/aws-graph/id/aws-cost-management-services> .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <http://www.w3.org/2004/02/skos/core#definition> "An AWS cost management service that produces pro forma billing data for groups of accounts, using custom pricing plans, pricing rules and custom line items for showback and chargeback, without changing the amounts AWS actually bills the payer or management account." .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <http://www.w3.org/2004/02/skos/core#prefLabel> "AWS Billing Conductor" .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/aws-graph/id/aws-billing-transfer> .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/aws-graph/id/aws-cost-and-usage-report> .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/aws-graph/id/aws-cost-explorer> .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/aws-graph/id/reserved-instances> .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/aws-graph/id/savings-plans> .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s1> .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s2> .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s3> .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s4> .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s5> .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s6> .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s7> .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s8> .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <https://github.com/john1hsu/aws-graph/ontology#dependsOn> <https://github.com/john1hsu/aws-graph/id/aws-organizations> .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <https://github.com/john1hsu/aws-graph/ontology#domain> "cost-management" .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <https://github.com/john1hsu/aws-graph/ontology#integratesWith> <https://github.com/john1hsu/aws-graph/id/aws-billing-transfer> .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <https://github.com/john1hsu/aws-graph/ontology#integratesWith> <https://github.com/john1hsu/aws-graph/id/aws-cost-and-usage-report> .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <https://github.com/john1hsu/aws-graph/ontology#integratesWith> <https://github.com/john1hsu/aws-graph/id/aws-cost-explorer> .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <https://github.com/john1hsu/aws-graph/ontology#securedBy> <https://github.com/john1hsu/aws-graph/id/aws-iam> .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <https://github.com/john1hsu/aws-graph/ontology#status> "current" .
+<https://github.com/john1hsu/aws-graph/id/aws-billing-conductor> <https://github.com/john1hsu/aws-graph/ontology#verifiedOn> "2026-11-29" .
 <https://github.com/john1hsu/aws-graph/id/aws-budgets> <http://purl.org/dc/terms/created> "2026-11-10" .
 <https://github.com/john1hsu/aws-graph/id/aws-budgets> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Service> .
 <https://github.com/john1hsu/aws-graph/id/aws-budgets> <http://www.w3.org/2000/01/rdf-schema#label> "AWS Budgets" .
@@ -11690,6 +11721,46 @@
 <https://github.com/john1hsu/aws-graph/id/source/aws-billing-and-cost-management/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
 <https://github.com/john1hsu/aws-graph/id/source/aws-billing-and-cost-management/s8> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/aws-graph/id/source/aws-billing-and-cost-management/s8> <https://schema.org/url> "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02-domain4.html" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s1> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s1> <http://purl.org/dc/terms/title> "What is pro forma billing data? - AWS Billing Conductor" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s1> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s1> <https://schema.org/url> "https://docs.aws.amazon.com/billingconductor/latest/userguide/understanding-proforma.html" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s2> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s2> <http://purl.org/dc/terms/title> "Concepts and best practice for AWS Billing Conductor - AWS Billing Conductor" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s2> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s2> <https://schema.org/url> "https://docs.aws.amazon.com/billingconductor/latest/userguide/best-practices.html" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s3> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s3> <http://purl.org/dc/terms/title> "AWS Billing Conductor Pricing" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s3> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s3> <https://schema.org/url> "https://aws.amazon.com/aws-cost-management/aws-billing-conductor/pricing/" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s4> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s4> <http://purl.org/dc/terms/title> "AWS Billing Conductor FAQs" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s4> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s4> <https://schema.org/url> "https://aws.amazon.com/aws-cost-management/aws-billing-conductor/faqs/" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s5> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s5> <http://purl.org/dc/terms/title> "AWS Billing Conductor now supports custom rates and usage tier pricing configurations" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s5> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s5> <https://schema.org/url> "https://aws.amazon.com/about-aws/whats-new/2026/09/AWS-Billing-Conductor-custom-rates-usage-tier/" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s6> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s6> <http://purl.org/dc/terms/title> "AWS Billing Conductor launches Passthrough Pricing Plan for Billing Transfer users" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s6> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s6> <https://schema.org/url> "https://aws.amazon.com/about-aws/whats-new/2026/04/aws-billing-conductor-launches-passthrough/" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s7> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s7> <http://purl.org/dc/terms/title> "AWS announces enhanced custom line item controls for AWS Billing Conductor" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s7> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s7> <https://schema.org/url> "https://aws.amazon.com/about-aws/whats-new/2025/12/enhanced-custom-line-item-controls-aws-billing-conductor/" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s8> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s8> <http://purl.org/dc/terms/title> "AWS launches Cost Explorer historical data retention for accounts in billing groups" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s8> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-billing-conductor/s8> <https://schema.org/url> "https://aws.amazon.com/about-aws/whats-new/2026/06/aws-cost-explorer/" .
 <https://github.com/john1hsu/aws-graph/id/source/aws-budgets/s1> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
 <https://github.com/john1hsu/aws-graph/id/source/aws-budgets/s1> <http://purl.org/dc/terms/title> "Managing your costs with AWS Budgets - AWS Cost Management" .
 <https://github.com/john1hsu/aws-graph/id/source/aws-budgets/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .

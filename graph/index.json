@@ -2235,6 +2235,31 @@
     ]
   },
   {
+    "id": "kt:aws-billing-conductor",
+    "title": "AWS Billing Conductor",
+    "aliases": [
+      "Billing Conductor",
+      "ABC",
+      "AWS ABC"
+    ],
+    "type": "Service",
+    "domain": "cost-management",
+    "file": "articles/cost-management/aws-billing-conductor.md",
+    "created": "2026-11-29",
+    "verified": "2026-11-29",
+    "status": "current",
+    "source_urls": [
+      "https://docs.aws.amazon.com/billingconductor/latest/userguide/understanding-proforma.html",
+      "https://docs.aws.amazon.com/billingconductor/latest/userguide/best-practices.html",
+      "https://aws.amazon.com/aws-cost-management/aws-billing-conductor/pricing/",
+      "https://aws.amazon.com/aws-cost-management/aws-billing-conductor/faqs/",
+      "https://aws.amazon.com/about-aws/whats-new/2026/09/AWS-Billing-Conductor-custom-rates-usage-tier/",
+      "https://aws.amazon.com/about-aws/whats-new/2026/04/aws-billing-conductor-launches-passthrough/",
+      "https://aws.amazon.com/about-aws/whats-new/2025/12/enhanced-custom-line-item-controls-aws-billing-conductor/",
+      "https://aws.amazon.com/about-aws/whats-new/2026/06/aws-cost-explorer/"
+    ]
+  },
+  {
     "id": "kt:aws-budgets",
     "title": "AWS Budgets",
     "aliases": [

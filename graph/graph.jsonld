@@ -10479,6 +10479,118 @@
       ]
     },
     {
+      "@id": "kt:aws-billing-conductor",
+      "@type": "kto:Service",
+      "skos:prefLabel": "AWS Billing Conductor",
+      "skos:definition": "An AWS cost management service that produces pro forma billing data for groups of accounts, using custom pricing plans, pricing rules and custom line items for showback and chargeback, without changing the amounts AWS actually bills the payer or management account.",
+      "kto:domain": "cost-management",
+      "dcterms:created": "2026-11-29",
+      "kto:verifiedOn": "2026-11-29",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "What is pro forma billing data? - AWS Billing Conductor",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/billingconductor/latest/userguide/understanding-proforma.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Concepts and best practice for AWS Billing Conductor - AWS Billing Conductor",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/billingconductor/latest/userguide/best-practices.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "AWS Billing Conductor Pricing",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://aws.amazon.com/aws-cost-management/aws-billing-conductor/pricing/",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "AWS Billing Conductor FAQs",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://aws.amazon.com/aws-cost-management/aws-billing-conductor/faqs/",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "AWS Billing Conductor now supports custom rates and usage tier pricing configurations",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://aws.amazon.com/about-aws/whats-new/2026/09/AWS-Billing-Conductor-custom-rates-usage-tier/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "AWS Billing Conductor launches Passthrough Pricing Plan for Billing Transfer users",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://aws.amazon.com/about-aws/whats-new/2026/04/aws-billing-conductor-launches-passthrough/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "AWS announces enhanced custom line item controls for AWS Billing Conductor",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://aws.amazon.com/about-aws/whats-new/2025/12/enhanced-custom-line-item-controls-aws-billing-conductor/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "AWS launches Cost Explorer historical data retention for accounts in billing groups",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://aws.amazon.com/about-aws/whats-new/2026/06/aws-cost-explorer/",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/cost-management/aws-billing-conductor.md",
+      "skos:altLabel": [
+        "Billing Conductor",
+        "ABC",
+        "AWS ABC"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:aws-cost-management-services"
+        },
+        {
+          "@id": "kt:aws-billing-and-cost-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:aws-cost-and-usage-report"
+        },
+        {
+          "@id": "kt:aws-cost-explorer"
+        },
+        {
+          "@id": "kt:aws-billing-transfer"
+        },
+        {
+          "@id": "kt:savings-plans"
+        },
+        {
+          "@id": "kt:reserved-instances"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:aws-organizations"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:aws-billing-transfer"
+        },
+        {
+          "@id": "kt:aws-cost-explorer"
+        },
+        {
+          "@id": "kt:aws-cost-and-usage-report"
+        }
+      ],
+      "kto:securedBy": [
+        {
+          "@id": "kt:aws-iam"
+        }
+      ]
+    },
+    {
       "@id": "kt:aws-budgets",
       "@type": "kto:Service",
       "skos:prefLabel": "AWS Budgets",
