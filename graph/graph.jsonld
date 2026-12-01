@@ -12673,6 +12673,113 @@
       ]
     },
     {
+      "@id": "kt:amazon-keyspaces",
+      "@type": "kto:Service",
+      "skos:prefLabel": "Amazon Keyspaces (for Apache Cassandra)",
+      "skos:definition": "AWS's serverless, Apache Cassandra-compatible wide-column database, which runs CQL workloads with existing Cassandra drivers, replicates every write three times across Availability Zones, and bills by on-demand or provisioned read/write capacity plus storage.",
+      "kto:domain": "databases",
+      "dcterms:created": "2026-12-01",
+      "kto:verifiedOn": "2026-12-01",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Amazon Keyspaces for Apache Cassandra FAQs",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://aws.amazon.com/keyspaces/faqs/",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Quotas for Amazon Keyspaces (for Apache Cassandra)",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/keyspaces/latest/devguide/quotas.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Configure on-demand capacity mode",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/keyspaces/latest/devguide/ReadWriteCapacityMode.OnDemand.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "How multi-Region replication works in Amazon Keyspaces",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/keyspaces/latest/devguide/multiRegion-replication_how-it-works.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Amazon Keyspaces (for Apache Cassandra) pricing",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://aws.amazon.com/keyspaces/pricing/",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Amazon Keyspaces (for Apache Cassandra) in AWS GovCloud (US)",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/govcloud-us/latest/UserGuide/govcloud-keyspaces.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Amazon Keyspaces (for Apache Cassandra) reduces prices by up to 75%",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://aws.amazon.com/about-aws/whats-new/2024/11/amazon-keyspaces-apache-cassandra-reduces-prices-75-percent",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/databases/amazon-keyspaces.md",
+      "skos:altLabel": [
+        "Amazon Keyspaces",
+        "Keyspaces",
+        "Amazon Managed Apache Cassandra Service",
+        "Amazon MCS"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:purpose-built-databases"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:amazon-dynamodb"
+        },
+        {
+          "@id": "kt:dynamodb-global-tables"
+        },
+        {
+          "@id": "kt:aws-govcloud-us"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:amazon-dynamodb"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:keyspaces-quotas"
+        }
+      ],
+      "kto:pricedBy": [
+        {
+          "@id": "kt:database-savings-plans"
+        }
+      ],
+      "kto:scopedTo": [
+        {
+          "@id": "kt:aws-regions"
+        }
+      ],
+      "kto:monitoredBy": [
+        {
+          "@id": "kt:amazon-cloudwatch"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:service-quotas"
+        }
+      ]
+    },
+    {
       "@id": "kt:amazon-memorydb",
       "@type": "kto:Service",
       "skos:prefLabel": "Amazon MemoryDB",

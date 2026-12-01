@@ -4,9 +4,9 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 
 | Node | Referenced by |
 |---|---|
+| `kt:database-savings-plans` | `kt:amazon-keyspaces`, `kt:amazon-neptune`, `kt:amazon-rds`, `kt:purpose-built-databases` |
 | `kt:vpc-quotas` | `kt:amazon-vpc`, `kt:security-groups-vs-network-acls`, `kt:subnets-and-route-tables`, `kt:vpc-peering` |
 | `kt:aws-billing-transfer` | `kt:aws-billing-and-cost-management`, `kt:aws-billing-conductor`, `kt:aws-billing-conductor` |
-| `kt:database-savings-plans` | `kt:amazon-neptune`, `kt:amazon-rds`, `kt:purpose-built-databases` |
 | `kt:kiro` | `kt:amazon-q-developer`, `kt:aws-builder-id` |
 | `kt:s3-storage-lens` | `kt:s3-lifecycle-policies`, `kt:s3-storage-classes` |
 | `kt:s3-versioning` | `kt:s3-lifecycle-policies`, `kt:s3-object-lock` |
@@ -101,6 +101,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:iam-policy-simulator` | `kt:iam-policy-evaluation-logic` |
 | `kt:icd-503` | `kt:aws-secret-and-top-secret-regions` |
 | `kt:kendra-quotas` | `kt:amazon-kendra` |
+| `kt:keyspaces-quotas` | `kt:amazon-keyspaces` |
 | `kt:kinesis-data-streams-quotas` | `kt:amazon-kinesis-data-streams` |
 | `kt:lake-formation-quotas` | `kt:aws-lake-formation` |
 | `kt:lambda-provisioned-concurrency` | `kt:lambda-cold-starts` |

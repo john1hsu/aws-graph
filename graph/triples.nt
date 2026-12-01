@@ -1040,6 +1040,35 @@
 <https://github.com/john1hsu/aws-graph/id/amazon-kendra> <https://github.com/john1hsu/aws-graph/ontology#scopedTo> <https://github.com/john1hsu/aws-graph/id/aws-regions> .
 <https://github.com/john1hsu/aws-graph/id/amazon-kendra> <https://github.com/john1hsu/aws-graph/ontology#status> "closed-to-new-customers" .
 <https://github.com/john1hsu/aws-graph/id/amazon-kendra> <https://github.com/john1hsu/aws-graph/ontology#verifiedOn> "2026-11-18" .
+<https://github.com/john1hsu/aws-graph/id/amazon-keyspaces> <http://purl.org/dc/terms/created> "2026-12-01" .
+<https://github.com/john1hsu/aws-graph/id/amazon-keyspaces> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Service> .
+<https://github.com/john1hsu/aws-graph/id/amazon-keyspaces> <http://www.w3.org/2000/01/rdf-schema#label> "Amazon Keyspaces (for Apache Cassandra)" .
+<https://github.com/john1hsu/aws-graph/id/amazon-keyspaces> <http://www.w3.org/2004/02/skos/core#altLabel> "Amazon Keyspaces" .
+<https://github.com/john1hsu/aws-graph/id/amazon-keyspaces> <http://www.w3.org/2004/02/skos/core#altLabel> "Amazon MCS" .
+<https://github.com/john1hsu/aws-graph/id/amazon-keyspaces> <http://www.w3.org/2004/02/skos/core#altLabel> "Amazon Managed Apache Cassandra Service" .
+<https://github.com/john1hsu/aws-graph/id/amazon-keyspaces> <http://www.w3.org/2004/02/skos/core#altLabel> "Keyspaces" .
+<https://github.com/john1hsu/aws-graph/id/amazon-keyspaces> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/aws-graph/id/purpose-built-databases> .
+<https://github.com/john1hsu/aws-graph/id/amazon-keyspaces> <http://www.w3.org/2004/02/skos/core#definition> "AWS's serverless, Apache Cassandra-compatible wide-column database, which runs CQL workloads with existing Cassandra drivers, replicates every write three times across Availability Zones, and bills by on-demand or provisioned read/write capacity plus storage." .
+<https://github.com/john1hsu/aws-graph/id/amazon-keyspaces> <http://www.w3.org/2004/02/skos/core#prefLabel> "Amazon Keyspaces (for Apache Cassandra)" .
+<https://github.com/john1hsu/aws-graph/id/amazon-keyspaces> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/aws-graph/id/amazon-dynamodb> .
+<https://github.com/john1hsu/aws-graph/id/amazon-keyspaces> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/aws-graph/id/aws-govcloud-us> .
+<https://github.com/john1hsu/aws-graph/id/amazon-keyspaces> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/aws-graph/id/dynamodb-global-tables> .
+<https://github.com/john1hsu/aws-graph/id/amazon-keyspaces> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s1> .
+<https://github.com/john1hsu/aws-graph/id/amazon-keyspaces> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s2> .
+<https://github.com/john1hsu/aws-graph/id/amazon-keyspaces> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s3> .
+<https://github.com/john1hsu/aws-graph/id/amazon-keyspaces> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s4> .
+<https://github.com/john1hsu/aws-graph/id/amazon-keyspaces> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s5> .
+<https://github.com/john1hsu/aws-graph/id/amazon-keyspaces> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s6> .
+<https://github.com/john1hsu/aws-graph/id/amazon-keyspaces> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s7> .
+<https://github.com/john1hsu/aws-graph/id/amazon-keyspaces> <https://github.com/john1hsu/aws-graph/ontology#alternativeTo> <https://github.com/john1hsu/aws-graph/id/amazon-dynamodb> .
+<https://github.com/john1hsu/aws-graph/id/amazon-keyspaces> <https://github.com/john1hsu/aws-graph/ontology#configuredVia> <https://github.com/john1hsu/aws-graph/id/service-quotas> .
+<https://github.com/john1hsu/aws-graph/id/amazon-keyspaces> <https://github.com/john1hsu/aws-graph/ontology#domain> "databases" .
+<https://github.com/john1hsu/aws-graph/id/amazon-keyspaces> <https://github.com/john1hsu/aws-graph/ontology#governedBy> <https://github.com/john1hsu/aws-graph/id/keyspaces-quotas> .
+<https://github.com/john1hsu/aws-graph/id/amazon-keyspaces> <https://github.com/john1hsu/aws-graph/ontology#monitoredBy> <https://github.com/john1hsu/aws-graph/id/amazon-cloudwatch> .
+<https://github.com/john1hsu/aws-graph/id/amazon-keyspaces> <https://github.com/john1hsu/aws-graph/ontology#pricedBy> <https://github.com/john1hsu/aws-graph/id/database-savings-plans> .
+<https://github.com/john1hsu/aws-graph/id/amazon-keyspaces> <https://github.com/john1hsu/aws-graph/ontology#scopedTo> <https://github.com/john1hsu/aws-graph/id/aws-regions> .
+<https://github.com/john1hsu/aws-graph/id/amazon-keyspaces> <https://github.com/john1hsu/aws-graph/ontology#status> "current" .
+<https://github.com/john1hsu/aws-graph/id/amazon-keyspaces> <https://github.com/john1hsu/aws-graph/ontology#verifiedOn> "2026-12-01" .
 <https://github.com/john1hsu/aws-graph/id/amazon-kinesis-data-streams> <http://purl.org/dc/terms/created> "2026-11-10" .
 <https://github.com/john1hsu/aws-graph/id/amazon-kinesis-data-streams> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Service> .
 <https://github.com/john1hsu/aws-graph/id/amazon-kinesis-data-streams> <http://www.w3.org/2000/01/rdf-schema#label> "Amazon Kinesis Data Streams" .
@@ -9851,6 +9880,41 @@
 <https://github.com/john1hsu/aws-graph/id/source/amazon-kendra/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-kendra/s8> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-kendra/s8> <https://schema.org/url> "https://docs.aws.amazon.com/kendra/latest/APIReference/API_CreateIndex.html" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s1> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s1> <http://purl.org/dc/terms/title> "Amazon Keyspaces for Apache Cassandra FAQs" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s1> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s1> <https://schema.org/url> "https://aws.amazon.com/keyspaces/faqs/" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s2> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s2> <http://purl.org/dc/terms/title> "Quotas for Amazon Keyspaces (for Apache Cassandra)" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s2> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s2> <https://schema.org/url> "https://docs.aws.amazon.com/keyspaces/latest/devguide/quotas.html" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s3> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s3> <http://purl.org/dc/terms/title> "Configure on-demand capacity mode" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s3> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s3> <https://schema.org/url> "https://docs.aws.amazon.com/keyspaces/latest/devguide/ReadWriteCapacityMode.OnDemand.html" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s4> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s4> <http://purl.org/dc/terms/title> "How multi-Region replication works in Amazon Keyspaces" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s4> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s4> <https://schema.org/url> "https://docs.aws.amazon.com/keyspaces/latest/devguide/multiRegion-replication_how-it-works.html" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s5> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s5> <http://purl.org/dc/terms/title> "Amazon Keyspaces (for Apache Cassandra) pricing" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s5> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s5> <https://schema.org/url> "https://aws.amazon.com/keyspaces/pricing/" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s6> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s6> <http://purl.org/dc/terms/title> "Amazon Keyspaces (for Apache Cassandra) in AWS GovCloud (US)" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s6> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s6> <https://schema.org/url> "https://docs.aws.amazon.com/govcloud-us/latest/UserGuide/govcloud-keyspaces.html" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s7> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s7> <http://purl.org/dc/terms/title> "Amazon Keyspaces (for Apache Cassandra) reduces prices by up to 75%" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s7> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-keyspaces/s7> <https://schema.org/url> "https://aws.amazon.com/about-aws/whats-new/2024/11/amazon-keyspaces-apache-cassandra-reduces-prices-75-percent" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-kinesis-data-streams/s1> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-kinesis-data-streams/s1> <http://purl.org/dc/terms/title> "What is Amazon Kinesis Data Streams? - Amazon Kinesis Data Streams" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-kinesis-data-streams/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .

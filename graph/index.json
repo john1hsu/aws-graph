@@ -898,6 +898,31 @@
     ]
   },
   {
+    "id": "kt:amazon-keyspaces",
+    "title": "Amazon Keyspaces (for Apache Cassandra)",
+    "aliases": [
+      "Amazon Keyspaces",
+      "Keyspaces",
+      "Amazon Managed Apache Cassandra Service",
+      "Amazon MCS"
+    ],
+    "type": "Service",
+    "domain": "databases",
+    "file": "articles/databases/amazon-keyspaces.md",
+    "created": "2026-12-01",
+    "verified": "2026-12-01",
+    "status": "current",
+    "source_urls": [
+      "https://aws.amazon.com/keyspaces/faqs/",
+      "https://docs.aws.amazon.com/keyspaces/latest/devguide/quotas.html",
+      "https://docs.aws.amazon.com/keyspaces/latest/devguide/ReadWriteCapacityMode.OnDemand.html",
+      "https://docs.aws.amazon.com/keyspaces/latest/devguide/multiRegion-replication_how-it-works.html",
+      "https://aws.amazon.com/keyspaces/pricing/",
+      "https://docs.aws.amazon.com/govcloud-us/latest/UserGuide/govcloud-keyspaces.html",
+      "https://aws.amazon.com/about-aws/whats-new/2024/11/amazon-keyspaces-apache-cassandra-reduces-prices-75-percent"
+    ]
+  },
+  {
     "id": "kt:amazon-kinesis-data-streams",
     "title": "Amazon Kinesis Data Streams",
     "aliases": [
