@@ -2257,6 +2257,32 @@
 <https://github.com/john1hsu/aws-graph/id/availability-zones> <https://github.com/john1hsu/aws-graph/ontology#partOf> <https://github.com/john1hsu/aws-graph/id/aws-regions> .
 <https://github.com/john1hsu/aws-graph/id/availability-zones> <https://github.com/john1hsu/aws-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/aws-graph/id/availability-zones> <https://github.com/john1hsu/aws-graph/ontology#verifiedOn> "2026-11-10" .
+<https://github.com/john1hsu/aws-graph/id/aws-account-management> <http://purl.org/dc/terms/created> "2026-12-02" .
+<https://github.com/john1hsu/aws-graph/id/aws-account-management> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Service> .
+<https://github.com/john1hsu/aws-graph/id/aws-account-management> <http://www.w3.org/2000/01/rdf-schema#label> "AWS Account Management" .
+<https://github.com/john1hsu/aws-graph/id/aws-account-management> <http://www.w3.org/2004/02/skos/core#altLabel> "AWS Account Management API" .
+<https://github.com/john1hsu/aws-graph/id/aws-account-management> <http://www.w3.org/2004/02/skos/core#altLabel> "Account Management" .
+<https://github.com/john1hsu/aws-graph/id/aws-account-management> <http://www.w3.org/2004/02/skos/core#altLabel> "Accounts API" .
+<https://github.com/john1hsu/aws-graph/id/aws-account-management> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/aws-graph/id/aws-management-and-governance-services> .
+<https://github.com/john1hsu/aws-graph/id/aws-account-management> <http://www.w3.org/2004/02/skos/core#definition> "The AWS service and API (namespace `account`) for changing an AWS account's own settings, such as its name, primary and alternate contacts, primary email and opt-in Regions, for one account or, through AWS Organizations trusted access, for every member account." .
+<https://github.com/john1hsu/aws-graph/id/aws-account-management> <http://www.w3.org/2004/02/skos/core#prefLabel> "AWS Account Management" .
+<https://github.com/john1hsu/aws-graph/id/aws-account-management> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/aws-graph/id/aws-control-tower> .
+<https://github.com/john1hsu/aws-graph/id/aws-account-management> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/aws-graph/id/aws-organizations> .
+<https://github.com/john1hsu/aws-graph/id/aws-account-management> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/aws-graph/id/aws-regions> .
+<https://github.com/john1hsu/aws-graph/id/aws-account-management> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/aws-graph/id/multi-account-strategy> .
+<https://github.com/john1hsu/aws-graph/id/aws-account-management> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s1> .
+<https://github.com/john1hsu/aws-graph/id/aws-account-management> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s2> .
+<https://github.com/john1hsu/aws-graph/id/aws-account-management> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s3> .
+<https://github.com/john1hsu/aws-graph/id/aws-account-management> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s4> .
+<https://github.com/john1hsu/aws-graph/id/aws-account-management> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s5> .
+<https://github.com/john1hsu/aws-graph/id/aws-account-management> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s6> .
+<https://github.com/john1hsu/aws-graph/id/aws-account-management> <https://github.com/john1hsu/aws-graph/ontology#domain> "governance-and-operations" .
+<https://github.com/john1hsu/aws-graph/id/aws-account-management> <https://github.com/john1hsu/aws-graph/ontology#governedBy> <https://github.com/john1hsu/aws-graph/id/account-management-quotas> .
+<https://github.com/john1hsu/aws-graph/id/aws-account-management> <https://github.com/john1hsu/aws-graph/ontology#integratesWith> <https://github.com/john1hsu/aws-graph/id/aws-organizations> .
+<https://github.com/john1hsu/aws-graph/id/aws-account-management> <https://github.com/john1hsu/aws-graph/ontology#monitoredBy> <https://github.com/john1hsu/aws-graph/id/aws-cloudtrail> .
+<https://github.com/john1hsu/aws-graph/id/aws-account-management> <https://github.com/john1hsu/aws-graph/ontology#securedBy> <https://github.com/john1hsu/aws-graph/id/aws-iam> .
+<https://github.com/john1hsu/aws-graph/id/aws-account-management> <https://github.com/john1hsu/aws-graph/ontology#status> "current" .
+<https://github.com/john1hsu/aws-graph/id/aws-account-management> <https://github.com/john1hsu/aws-graph/ontology#verifiedOn> "2026-12-02" .
 <https://github.com/john1hsu/aws-graph/id/aws-ai-factories> <http://purl.org/dc/terms/created> "2026-11-17" .
 <https://github.com/john1hsu/aws-graph/id/aws-ai-factories> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Service> .
 <https://github.com/john1hsu/aws-graph/id/aws-ai-factories> <http://www.w3.org/2000/01/rdf-schema#label> "AWS AI Factories" .
@@ -11385,6 +11411,36 @@
 <https://github.com/john1hsu/aws-graph/id/source/availability-zones/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
 <https://github.com/john1hsu/aws-graph/id/source/availability-zones/s9> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/aws-graph/id/source/availability-zones/s9> <https://schema.org/url> "https://docs.aws.amazon.com/arc-zonal-shift/latest/api/Welcome.html" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s1> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s1> <http://purl.org/dc/terms/title> "Welcome - AWS Account Management (API Reference)" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s1> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s1> <https://schema.org/url> "https://docs.aws.amazon.com/accounts/latest/APIReference/Welcome.html" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s2> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s2> <http://purl.org/dc/terms/title> "Quotas for AWS Account Management" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s2> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s2> <https://schema.org/url> "https://docs.aws.amazon.com/accounts/latest/reference/quotas.html" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s3> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s3> <http://purl.org/dc/terms/title> "Update the alternate contacts for your AWS account - AWS Account Management" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s3> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s3> <https://schema.org/url> "https://docs.aws.amazon.com/accounts/latest/reference/manage-acct-update-contact-alternate.html" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s4> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s4> <http://purl.org/dc/terms/title> "Enable or disable AWS Regions in your account - AWS Account Management" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s4> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s4> <https://schema.org/url> "https://docs.aws.amazon.com/accounts/latest/reference/manage-acct-regions.html" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s5> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s5> <http://purl.org/dc/terms/title> "Update the account name - AWS Account Management" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s5> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s5> <https://schema.org/url> "https://docs.aws.amazon.com/accounts/latest/reference/manage-acct-update-acct-name.html" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s6> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s6> <http://purl.org/dc/terms/title> "Document history for the Account Management User Guide - AWS Account Management" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s6> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-account-management/s6> <https://schema.org/url> "https://docs.aws.amazon.com/accounts/latest/reference/doc-history.html" .
 <https://github.com/john1hsu/aws-graph/id/source/aws-ai-factories/s1> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
 <https://github.com/john1hsu/aws-graph/id/source/aws-ai-factories/s1> <http://purl.org/dc/terms/title> "AWS AI Factories" .
 <https://github.com/john1hsu/aws-graph/id/source/aws-ai-factories/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .

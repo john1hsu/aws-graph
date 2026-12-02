@@ -17382,6 +17382,99 @@
       ]
     },
     {
+      "@id": "kt:aws-account-management",
+      "@type": "kto:Service",
+      "skos:prefLabel": "AWS Account Management",
+      "skos:definition": "The AWS service and API (namespace `account`) for changing an AWS account's own settings, such as its name, primary and alternate contacts, primary email and opt-in Regions, for one account or, through AWS Organizations trusted access, for every member account.",
+      "kto:domain": "governance-and-operations",
+      "dcterms:created": "2026-12-02",
+      "kto:verifiedOn": "2026-12-02",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Welcome - AWS Account Management (API Reference)",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/accounts/latest/APIReference/Welcome.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Quotas for AWS Account Management",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/accounts/latest/reference/quotas.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Update the alternate contacts for your AWS account - AWS Account Management",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/accounts/latest/reference/manage-acct-update-contact-alternate.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Enable or disable AWS Regions in your account - AWS Account Management",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/accounts/latest/reference/manage-acct-regions.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Update the account name - AWS Account Management",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/accounts/latest/reference/manage-acct-update-acct-name.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Document history for the Account Management User Guide - AWS Account Management",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/accounts/latest/reference/doc-history.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/governance-and-operations/aws-account-management.md",
+      "skos:altLabel": [
+        "Account Management",
+        "AWS Account Management API",
+        "Accounts API"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:aws-management-and-governance-services"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:aws-organizations"
+        },
+        {
+          "@id": "kt:multi-account-strategy"
+        },
+        {
+          "@id": "kt:aws-control-tower"
+        },
+        {
+          "@id": "kt:aws-regions"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:aws-organizations"
+        }
+      ],
+      "kto:securedBy": [
+        {
+          "@id": "kt:aws-iam"
+        }
+      ],
+      "kto:monitoredBy": [
+        {
+          "@id": "kt:aws-cloudtrail"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:account-management-quotas"
+        }
+      ]
+    },
+    {
       "@id": "kt:aws-config",
       "@type": "kto:Service",
       "skos:prefLabel": "AWS Config",

@@ -1974,6 +1974,29 @@
     ]
   },
   {
+    "id": "kt:aws-account-management",
+    "title": "AWS Account Management",
+    "aliases": [
+      "Account Management",
+      "AWS Account Management API",
+      "Accounts API"
+    ],
+    "type": "Service",
+    "domain": "governance-and-operations",
+    "file": "articles/governance-and-operations/aws-account-management.md",
+    "created": "2026-12-02",
+    "verified": "2026-12-02",
+    "status": "current",
+    "source_urls": [
+      "https://docs.aws.amazon.com/accounts/latest/APIReference/Welcome.html",
+      "https://docs.aws.amazon.com/accounts/latest/reference/quotas.html",
+      "https://docs.aws.amazon.com/accounts/latest/reference/manage-acct-update-contact-alternate.html",
+      "https://docs.aws.amazon.com/accounts/latest/reference/manage-acct-regions.html",
+      "https://docs.aws.amazon.com/accounts/latest/reference/manage-acct-update-acct-name.html",
+      "https://docs.aws.amazon.com/accounts/latest/reference/doc-history.html"
+    ]
+  },
+  {
     "id": "kt:aws-ai-factories",
     "title": "AWS AI Factories",
     "aliases": [
