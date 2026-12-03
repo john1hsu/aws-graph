@@ -4250,6 +4250,28 @@
     ]
   },
   {
+    "id": "kt:aws-region-selection",
+    "title": "AWS Region selection",
+    "aliases": [
+      "choosing an AWS Region",
+      "selecting an AWS Region",
+      "Region selection"
+    ],
+    "type": "Concept",
+    "domain": "global-infrastructure",
+    "file": "articles/global-infrastructure/aws-region-selection.md",
+    "created": "2026-12-03",
+    "verified": "2026-12-03",
+    "status": "concept",
+    "source_urls": [
+      "https://aws.amazon.com/blogs/architecture/what-to-consider-when-selecting-a-region-for-your-workloads",
+      "https://docs.aws.amazon.com/wellarchitected/latest/framework/sus_sus_region_a2.html",
+      "https://docs.aws.amazon.com/wellarchitected/latest/framework/cost_pricing_model_region_cost.html",
+      "https://aws.amazon.com/blogs/aws/introducing-aws-capabilities-by-region-for-easier-regional-planning-and-faster-global-deployments",
+      "https://aws.amazon.com/about-aws/whats-new/2025/11/aws-regional-planning-tool-builder-center"
+    ]
+  },
+  {
     "id": "kt:aws-regions",
     "title": "AWS Regions",
     "aliases": [

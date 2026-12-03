@@ -16667,6 +16667,86 @@
       ]
     },
     {
+      "@id": "kt:aws-region-selection",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "AWS Region selection",
+      "skos:definition": "The decision of which AWS Region (or Regions) should host a workload, made by weighing compliance and data residency first, then latency to users, Regional price differences, service and feature availability, and, in the Well-Architected sustainability guidance, the carbon intensity of the local grid.",
+      "kto:domain": "global-infrastructure",
+      "dcterms:created": "2026-12-03",
+      "kto:verifiedOn": "2026-12-03",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "What to Consider when Selecting a Region for your Workloads",
+          "dcterms:publisher": "Amazon Web Services (AWS Architecture Blog)",
+          "schema:url": "https://aws.amazon.com/blogs/architecture/what-to-consider-when-selecting-a-region-for-your-workloads",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "SUS01-BP01 Choose Region based on both business requirements and sustainability goals - AWS Well-Architected Framework",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/sus_sus_region_a2.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "COST07-BP02 Choose Regions based on cost - AWS Well-Architected Framework",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/cost_pricing_model_region_cost.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Introducing AWS Capabilities by Region for easier Regional planning and faster global deployments",
+          "dcterms:publisher": "Amazon Web Services (AWS News Blog)",
+          "schema:url": "https://aws.amazon.com/blogs/aws/introducing-aws-capabilities-by-region-for-easier-regional-planning-and-faster-global-deployments",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "AWS announces a new Regional planning tool in Builder Center",
+          "dcterms:publisher": "Amazon Web Services (What's New with AWS)",
+          "schema:url": "https://aws.amazon.com/about-aws/whats-new/2025/11/aws-regional-planning-tool-builder-center",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/global-infrastructure/aws-region-selection.md",
+      "skos:altLabel": [
+        "choosing an AWS Region",
+        "selecting an AWS Region",
+        "Region selection"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:aws-regions"
+        },
+        {
+          "@id": "kt:sustainability-pillar"
+        },
+        {
+          "@id": "kt:cost-optimization-pillar"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:multi-region-architecture"
+        },
+        {
+          "@id": "kt:aws-pricing-calculator"
+        },
+        {
+          "@id": "kt:amazon-cloudfront"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:data-residency-on-aws"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:aws-capabilities-by-region"
+        }
+      ]
+    },
+    {
       "@id": "kt:aws-regions",
       "@type": "kto:InfrastructureConcept",
       "skos:prefLabel": "AWS Regions",

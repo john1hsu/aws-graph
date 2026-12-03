@@ -31,6 +31,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:aws-amplify` | `kt:aws-appsync` |
 | `kt:aws-app-runner` | `kt:aws-container-services` |
 | `kt:aws-auto-scaling` | `kt:amazon-ec2-auto-scaling` |
+| `kt:aws-capabilities-by-region` | `kt:aws-region-selection` |
 | `kt:aws-client-vpn` | `kt:aws-site-to-site-vpn` |
 | `kt:aws-cloudtrail-lake` | `kt:amazon-security-lake` |
 | `kt:aws-codecommit` | `kt:aws-developer-tools` |

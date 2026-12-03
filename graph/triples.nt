@@ -4883,6 +4883,30 @@
 <https://github.com/john1hsu/aws-graph/id/aws-privatelink> <https://github.com/john1hsu/aws-graph/ontology#scopedTo> <https://github.com/john1hsu/aws-graph/id/aws-regions> .
 <https://github.com/john1hsu/aws-graph/id/aws-privatelink> <https://github.com/john1hsu/aws-graph/ontology#status> "current" .
 <https://github.com/john1hsu/aws-graph/id/aws-privatelink> <https://github.com/john1hsu/aws-graph/ontology#verifiedOn> "2026-11-14" .
+<https://github.com/john1hsu/aws-graph/id/aws-region-selection> <http://purl.org/dc/terms/created> "2026-12-03" .
+<https://github.com/john1hsu/aws-graph/id/aws-region-selection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Concept> .
+<https://github.com/john1hsu/aws-graph/id/aws-region-selection> <http://www.w3.org/2000/01/rdf-schema#label> "AWS Region selection" .
+<https://github.com/john1hsu/aws-graph/id/aws-region-selection> <http://www.w3.org/2004/02/skos/core#altLabel> "Region selection" .
+<https://github.com/john1hsu/aws-graph/id/aws-region-selection> <http://www.w3.org/2004/02/skos/core#altLabel> "choosing an AWS Region" .
+<https://github.com/john1hsu/aws-graph/id/aws-region-selection> <http://www.w3.org/2004/02/skos/core#altLabel> "selecting an AWS Region" .
+<https://github.com/john1hsu/aws-graph/id/aws-region-selection> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/aws-graph/id/aws-regions> .
+<https://github.com/john1hsu/aws-graph/id/aws-region-selection> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/aws-graph/id/cost-optimization-pillar> .
+<https://github.com/john1hsu/aws-graph/id/aws-region-selection> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/aws-graph/id/sustainability-pillar> .
+<https://github.com/john1hsu/aws-graph/id/aws-region-selection> <http://www.w3.org/2004/02/skos/core#definition> "The decision of which AWS Region (or Regions) should host a workload, made by weighing compliance and data residency first, then latency to users, Regional price differences, service and feature availability, and, in the Well-Architected sustainability guidance, the carbon intensity of the local grid." .
+<https://github.com/john1hsu/aws-graph/id/aws-region-selection> <http://www.w3.org/2004/02/skos/core#prefLabel> "AWS Region selection" .
+<https://github.com/john1hsu/aws-graph/id/aws-region-selection> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/aws-graph/id/amazon-cloudfront> .
+<https://github.com/john1hsu/aws-graph/id/aws-region-selection> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/aws-graph/id/aws-pricing-calculator> .
+<https://github.com/john1hsu/aws-graph/id/aws-region-selection> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/aws-graph/id/multi-region-architecture> .
+<https://github.com/john1hsu/aws-graph/id/aws-region-selection> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s1> .
+<https://github.com/john1hsu/aws-graph/id/aws-region-selection> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s2> .
+<https://github.com/john1hsu/aws-graph/id/aws-region-selection> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s3> .
+<https://github.com/john1hsu/aws-graph/id/aws-region-selection> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s4> .
+<https://github.com/john1hsu/aws-graph/id/aws-region-selection> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s5> .
+<https://github.com/john1hsu/aws-graph/id/aws-region-selection> <https://github.com/john1hsu/aws-graph/ontology#domain> "global-infrastructure" .
+<https://github.com/john1hsu/aws-graph/id/aws-region-selection> <https://github.com/john1hsu/aws-graph/ontology#governedBy> <https://github.com/john1hsu/aws-graph/id/data-residency-on-aws> .
+<https://github.com/john1hsu/aws-graph/id/aws-region-selection> <https://github.com/john1hsu/aws-graph/ontology#integratesWith> <https://github.com/john1hsu/aws-graph/id/aws-capabilities-by-region> .
+<https://github.com/john1hsu/aws-graph/id/aws-region-selection> <https://github.com/john1hsu/aws-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/aws-graph/id/aws-region-selection> <https://github.com/john1hsu/aws-graph/ontology#verifiedOn> "2026-12-03" .
 <https://github.com/john1hsu/aws-graph/id/aws-regions> <http://purl.org/dc/terms/created> "2026-11-08" .
 <https://github.com/john1hsu/aws-graph/id/aws-regions> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#InfrastructureConcept> .
 <https://github.com/john1hsu/aws-graph/id/aws-regions> <http://www.w3.org/2000/01/rdf-schema#label> "AWS Regions" .
@@ -14591,6 +14615,31 @@
 <https://github.com/john1hsu/aws-graph/id/source/aws-privatelink/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
 <https://github.com/john1hsu/aws-graph/id/source/aws-privatelink/s8> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/aws-graph/id/source/aws-privatelink/s8> <https://schema.org/url> "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s1> <http://purl.org/dc/terms/publisher> "Amazon Web Services (AWS Architecture Blog)" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s1> <http://purl.org/dc/terms/title> "What to Consider when Selecting a Region for your Workloads" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s1> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s1> <https://schema.org/url> "https://aws.amazon.com/blogs/architecture/what-to-consider-when-selecting-a-region-for-your-workloads" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s2> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s2> <http://purl.org/dc/terms/title> "SUS01-BP01 Choose Region based on both business requirements and sustainability goals - AWS Well-Architected Framework" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s2> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s2> <https://schema.org/url> "https://docs.aws.amazon.com/wellarchitected/latest/framework/sus_sus_region_a2.html" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s3> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s3> <http://purl.org/dc/terms/title> "COST07-BP02 Choose Regions based on cost - AWS Well-Architected Framework" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s3> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s3> <https://schema.org/url> "https://docs.aws.amazon.com/wellarchitected/latest/framework/cost_pricing_model_region_cost.html" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s4> <http://purl.org/dc/terms/publisher> "Amazon Web Services (AWS News Blog)" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s4> <http://purl.org/dc/terms/title> "Introducing AWS Capabilities by Region for easier Regional planning and faster global deployments" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s4> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s4> <https://schema.org/url> "https://aws.amazon.com/blogs/aws/introducing-aws-capabilities-by-region-for-easier-regional-planning-and-faster-global-deployments" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s5> <http://purl.org/dc/terms/publisher> "Amazon Web Services (What's New with AWS)" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s5> <http://purl.org/dc/terms/title> "AWS announces a new Regional planning tool in Builder Center" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s5> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-region-selection/s5> <https://schema.org/url> "https://aws.amazon.com/about-aws/whats-new/2025/11/aws-regional-planning-tool-builder-center" .
 <https://github.com/john1hsu/aws-graph/id/source/aws-regions/s1> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
 <https://github.com/john1hsu/aws-graph/id/source/aws-regions/s1> <http://purl.org/dc/terms/title> "AWS Regions - AWS Regions and Availability Zones" .
 <https://github.com/john1hsu/aws-graph/id/source/aws-regions/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
