@@ -111,13 +111,15 @@
 <https://github.com/john1hsu/aws-graph/id/amazon-athena> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-athena/s4> .
 <https://github.com/john1hsu/aws-graph/id/amazon-athena> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-athena/s5> .
 <https://github.com/john1hsu/aws-graph/id/amazon-athena> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-athena/s6> .
+<https://github.com/john1hsu/aws-graph/id/amazon-athena> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-athena/s7> .
+<https://github.com/john1hsu/aws-graph/id/amazon-athena> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-athena/s8> .
 <https://github.com/john1hsu/aws-graph/id/amazon-athena> <https://github.com/john1hsu/aws-graph/ontology#alternativeTo> <https://github.com/john1hsu/aws-graph/id/amazon-emr> .
 <https://github.com/john1hsu/aws-graph/id/amazon-athena> <https://github.com/john1hsu/aws-graph/ontology#alternativeTo> <https://github.com/john1hsu/aws-graph/id/amazon-redshift> .
 <https://github.com/john1hsu/aws-graph/id/amazon-athena> <https://github.com/john1hsu/aws-graph/ontology#dependsOn> <https://github.com/john1hsu/aws-graph/id/amazon-s3> .
 <https://github.com/john1hsu/aws-graph/id/amazon-athena> <https://github.com/john1hsu/aws-graph/ontology#domain> "analytics" .
 <https://github.com/john1hsu/aws-graph/id/amazon-athena> <https://github.com/john1hsu/aws-graph/ontology#integratesWith> <https://github.com/john1hsu/aws-graph/id/aws-glue> .
 <https://github.com/john1hsu/aws-graph/id/amazon-athena> <https://github.com/john1hsu/aws-graph/ontology#status> "current" .
-<https://github.com/john1hsu/aws-graph/id/amazon-athena> <https://github.com/john1hsu/aws-graph/ontology#verifiedOn> "2026-11-08" .
+<https://github.com/john1hsu/aws-graph/id/amazon-athena> <https://github.com/john1hsu/aws-graph/ontology#verifiedOn> "2026-12-05" .
 <https://github.com/john1hsu/aws-graph/id/amazon-aurora> <http://purl.org/dc/terms/created> "2026-11-10" .
 <https://github.com/john1hsu/aws-graph/id/amazon-aurora> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Service> .
 <https://github.com/john1hsu/aws-graph/id/amazon-aurora> <http://www.w3.org/2000/01/rdf-schema#label> "Amazon Aurora" .
@@ -1671,6 +1673,7 @@
 <https://github.com/john1hsu/aws-graph/id/amazon-s3> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/aws-graph/id/amazon-athena> .
 <https://github.com/john1hsu/aws-graph/id/amazon-s3> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/aws-graph/id/data-lake-on-aws> .
 <https://github.com/john1hsu/aws-graph/id/amazon-s3> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/aws-graph/id/s3-storage-classes> .
+<https://github.com/john1hsu/aws-graph/id/amazon-s3> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s10> .
 <https://github.com/john1hsu/aws-graph/id/amazon-s3> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s1> .
 <https://github.com/john1hsu/aws-graph/id/amazon-s3> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s2> .
 <https://github.com/john1hsu/aws-graph/id/amazon-s3> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s3> .
@@ -1678,6 +1681,8 @@
 <https://github.com/john1hsu/aws-graph/id/amazon-s3> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s5> .
 <https://github.com/john1hsu/aws-graph/id/amazon-s3> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s6> .
 <https://github.com/john1hsu/aws-graph/id/amazon-s3> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s7> .
+<https://github.com/john1hsu/aws-graph/id/amazon-s3> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s8> .
+<https://github.com/john1hsu/aws-graph/id/amazon-s3> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s9> .
 <https://github.com/john1hsu/aws-graph/id/amazon-s3> <https://github.com/john1hsu/aws-graph/ontology#alternativeTo> <https://github.com/john1hsu/aws-graph/id/amazon-efs> .
 <https://github.com/john1hsu/aws-graph/id/amazon-s3> <https://github.com/john1hsu/aws-graph/ontology#domain> "storage" .
 <https://github.com/john1hsu/aws-graph/id/amazon-s3> <https://github.com/john1hsu/aws-graph/ontology#governedBy> <https://github.com/john1hsu/aws-graph/id/amazon-s3-quotas> .
@@ -1685,7 +1690,7 @@
 <https://github.com/john1hsu/aws-graph/id/amazon-s3> <https://github.com/john1hsu/aws-graph/ontology#scopedTo> <https://github.com/john1hsu/aws-graph/id/aws-regions> .
 <https://github.com/john1hsu/aws-graph/id/amazon-s3> <https://github.com/john1hsu/aws-graph/ontology#securedBy> <https://github.com/john1hsu/aws-graph/id/aws-iam> .
 <https://github.com/john1hsu/aws-graph/id/amazon-s3> <https://github.com/john1hsu/aws-graph/ontology#status> "current" .
-<https://github.com/john1hsu/aws-graph/id/amazon-s3> <https://github.com/john1hsu/aws-graph/ontology#verifiedOn> "2026-11-08" .
+<https://github.com/john1hsu/aws-graph/id/amazon-s3> <https://github.com/john1hsu/aws-graph/ontology#verifiedOn> "2026-12-05" .
 <https://github.com/john1hsu/aws-graph/id/amazon-sagemaker-ai> <http://purl.org/dc/terms/created> "2026-11-10" .
 <https://github.com/john1hsu/aws-graph/id/amazon-sagemaker-ai> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Service> .
 <https://github.com/john1hsu/aws-graph/id/amazon-sagemaker-ai> <http://www.w3.org/2000/01/rdf-schema#label> "Amazon SageMaker AI" .
@@ -8744,7 +8749,7 @@
 <https://github.com/john1hsu/aws-graph/id/source/amazon-athena/s2> <http://purl.org/dc/terms/title> "Amazon Athena Pricing" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-athena/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-athena/s2> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
-<https://github.com/john1hsu/aws-graph/id/source/amazon-athena/s2> <https://schema.org/url> "https://aws.amazon.com/athena/pricing/?p=ps" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-athena/s2> <https://schema.org/url> "https://aws.amazon.com/athena/pricing/" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-athena/s3> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-athena/s3> <http://purl.org/dc/terms/title> "Service Quotas - Amazon Athena" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-athena/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
@@ -8765,6 +8770,16 @@
 <https://github.com/john1hsu/aws-graph/id/source/amazon-athena/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-athena/s6> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-blog" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-athena/s6> <https://schema.org/url> "https://aws.amazon.com/blogs/big-data/top-10-performance-tuning-tips-for-amazon-athena" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-athena/s7> <http://purl.org/dc/terms/publisher> "Amazon Web Services (What's New with AWS)" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-athena/s7> <http://purl.org/dc/terms/title> "Amazon Athena powered by DuckDB, now available in preview" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-athena/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-athena/s7> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-athena/s7> <https://schema.org/url> "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb/" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-athena/s8> <http://purl.org/dc/terms/publisher> "Amazon Web Services (What's New with AWS)" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-athena/s8> <http://purl.org/dc/terms/title> "Amazon Athena introduces system tables for observability, auditing, and usage analytics" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-athena/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-athena/s8> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-athena/s8> <https://schema.org/url> "https://aws.amazon.com/about-aws/whats-new/2026/11/athena-system-tables/" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-aurora/s1> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-aurora/s1> <http://purl.org/dc/terms/title> "What is Amazon Aurora?" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-aurora/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
@@ -10700,6 +10715,11 @@
 <https://github.com/john1hsu/aws-graph/id/source/amazon-s3-quotas/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-s3-quotas/s6> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-s3-quotas/s6> <https://schema.org/url> "https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors-limitations.html" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s10> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s10> <http://purl.org/dc/terms/title> "Document history - Amazon Simple Storage Service" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s10> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s10> <https://schema.org/url> "https://docs.aws.amazon.com/AmazonS3/latest/dev/WhatsNew.html" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s1> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s1> <http://purl.org/dc/terms/title> "Amazon S3 FAQs" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
@@ -10735,6 +10755,16 @@
 <https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s7> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-blog" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s7> <https://schema.org/url> "https://aws.amazon.com/blogs/aws/top-announcements-of-aws-reinvent-2025/" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s8> <http://purl.org/dc/terms/publisher> "Amazon Web Services (What's New with AWS)" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s8> <http://purl.org/dc/terms/title> "Amazon S3 now supports setting S3 Intelligent-Tiering as the default storage class" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s8> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s8> <https://schema.org/url> "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-intelligent-tiering-default-storage-class/" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s9> <http://purl.org/dc/terms/publisher> "Amazon Web Services (What's New with AWS)" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s9> <http://purl.org/dc/terms/title> "Amazon S3 removes 30-day minimum for transitions to S3 Standard-IA and S3 One Zone-IA" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s9> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-s3/s9> <https://schema.org/url> "https://aws.amazon.com/about-aws/whats-new/2026/07/s3-removes-30-day-transitions-standard-ia-one-zone-ia/" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-sagemaker-ai/s1> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-sagemaker-ai/s1> <http://purl.org/dc/terms/title> "What is Amazon SageMaker AI?" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-sagemaker-ai/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .

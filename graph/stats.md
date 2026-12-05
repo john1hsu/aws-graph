@@ -3,7 +3,7 @@
 - Articles (nodes written): **321**
 - Frontier nodes (referenced, unwritten): **147**
 - Edges: **3048**
-- Citations: **2140**
+- Citations: **2145**
 
 - Weakly connected components: **1**
 - Isolated articles (no edges): **0**
@@ -81,8 +81,8 @@
 
 ## By month verified (oldest = most likely stale)
 
-- 2026-11: 318
-- 2026-12: 3
+- 2026-11: 316
+- 2026-12: 5
 
 ## By status
 

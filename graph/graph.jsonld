@@ -1793,7 +1793,7 @@
       "skos:definition": "AWS's serverless, interactive query service that runs standard SQL (on a Trino-based engine) and Apache Spark directly against data in Amazon S3 and other sources, billed per terabyte scanned or by reserved DPU capacity.",
       "kto:domain": "analytics",
       "dcterms:created": "2026-11-08",
-      "kto:verifiedOn": "2026-11-08",
+      "kto:verifiedOn": "2026-12-05",
       "kto:status": "current",
       "prov:wasDerivedFrom": [
         {
@@ -1805,7 +1805,7 @@
         {
           "dcterms:title": "Amazon Athena Pricing",
           "dcterms:publisher": "Amazon Web Services",
-          "schema:url": "https://aws.amazon.com/athena/pricing/?p=ps",
+          "schema:url": "https://aws.amazon.com/athena/pricing/",
           "kto:sourceType": "official-docs"
         },
         {
@@ -1830,6 +1830,18 @@
           "dcterms:title": "Top 10 performance tuning tips for Amazon Athena",
           "dcterms:publisher": "Amazon Web Services (AWS Big Data Blog)",
           "schema:url": "https://aws.amazon.com/blogs/big-data/top-10-performance-tuning-tips-for-amazon-athena",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Amazon Athena powered by DuckDB, now available in preview",
+          "dcterms:publisher": "Amazon Web Services (What's New with AWS)",
+          "schema:url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Amazon Athena introduces system tables for observability, auditing, and usage analytics",
+          "dcterms:publisher": "Amazon Web Services (What's New with AWS)",
+          "schema:url": "https://aws.amazon.com/about-aws/whats-new/2026/11/athena-system-tables/",
           "kto:sourceType": "official-blog"
         }
       ],
@@ -30421,7 +30433,7 @@
       "skos:definition": "AWS's regional object storage service for storing and retrieving any amount of data as objects in buckets, with strong read-after-write consistency, multiple storage classes, and specialised bucket types for low-latency, tabular (Apache Iceberg) and vector data.",
       "kto:domain": "storage",
       "dcterms:created": "2026-11-08",
-      "kto:verifiedOn": "2026-11-08",
+      "kto:verifiedOn": "2026-12-05",
       "kto:status": "current",
       "prov:wasDerivedFrom": [
         {
@@ -30465,6 +30477,24 @@
           "dcterms:publisher": "Amazon Web Services (AWS News Blog)",
           "schema:url": "https://aws.amazon.com/blogs/aws/top-announcements-of-aws-reinvent-2025/",
           "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Amazon S3 now supports setting S3 Intelligent-Tiering as the default storage class",
+          "dcterms:publisher": "Amazon Web Services (What's New with AWS)",
+          "schema:url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-intelligent-tiering-default-storage-class/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Amazon S3 removes 30-day minimum for transitions to S3 Standard-IA and S3 One Zone-IA",
+          "dcterms:publisher": "Amazon Web Services (What's New with AWS)",
+          "schema:url": "https://aws.amazon.com/about-aws/whats-new/2026/07/s3-removes-30-day-transitions-standard-ia-one-zone-ia/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Document history - Amazon Simple Storage Service",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/AmazonS3/latest/dev/WhatsNew.html",
+          "kto:sourceType": "official-docs"
         }
       ],
       "kto:file": "articles/storage/amazon-s3.md",

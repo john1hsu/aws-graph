@@ -91,15 +91,17 @@
     "domain": "analytics",
     "file": "articles/analytics/amazon-athena.md",
     "created": "2026-11-08",
-    "verified": "2026-11-08",
+    "verified": "2026-12-05",
     "status": "current",
     "source_urls": [
       "https://aws.amazon.com/athena/faqs/",
-      "https://aws.amazon.com/athena/pricing/?p=ps",
+      "https://aws.amazon.com/athena/pricing/",
       "https://docs.aws.amazon.com/athena/latest/ug/service-limits.html",
       "https://docs.aws.amazon.com/general/latest/gr/athena.html",
       "https://docs.aws.amazon.com/athena/latest/ug/workgroups-setting-control-limits-cloudwatch.html",
-      "https://aws.amazon.com/blogs/big-data/top-10-performance-tuning-tips-for-amazon-athena"
+      "https://aws.amazon.com/blogs/big-data/top-10-performance-tuning-tips-for-amazon-athena",
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb/",
+      "https://aws.amazon.com/about-aws/whats-new/2026/11/athena-system-tables/"
     ]
   },
   {
@@ -1408,7 +1410,7 @@
     "domain": "storage",
     "file": "articles/storage/amazon-s3.md",
     "created": "2026-11-08",
-    "verified": "2026-11-08",
+    "verified": "2026-12-05",
     "status": "current",
     "source_urls": [
       "https://aws.amazon.com/s3/faqs/",
@@ -1417,7 +1419,10 @@
       "https://aws.amazon.com/s3/pricing/",
       "https://aws.amazon.com/about-aws/whats-new/2025/12/amazon-s3-maximum-object-size-50-tb/",
       "https://docs.aws.amazon.com/AmazonS3/latest/userguide/optimizing-performance.html",
-      "https://aws.amazon.com/blogs/aws/top-announcements-of-aws-reinvent-2025/"
+      "https://aws.amazon.com/blogs/aws/top-announcements-of-aws-reinvent-2025/",
+      "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-intelligent-tiering-default-storage-class/",
+      "https://aws.amazon.com/about-aws/whats-new/2026/07/s3-removes-30-day-transitions-standard-ia-one-zone-ia/",
+      "https://docs.aws.amazon.com/AmazonS3/latest/dev/WhatsNew.html"
     ]
   },
   {
