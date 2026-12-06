@@ -26868,6 +26868,88 @@
       ]
     },
     {
+      "@id": "kt:aws-cloudtrail-lake",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "AWS CloudTrail Lake",
+      "skos:definition": "A managed audit data lake inside AWS CloudTrail that stores CloudTrail events, AWS Config configuration items, Audit Manager evidence and external activity logs in immutable, columnar event data stores queried with Trino-based SQL; closed to new customers since May 31, 2026, with Amazon CloudWatch as AWS's recommended migration target.",
+      "kto:domain": "security",
+      "dcterms:created": "2026-12-06",
+      "kto:verifiedOn": "2026-12-06",
+      "kto:status": "closed-to-new-customers",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Working with AWS CloudTrail Lake",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-lake.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "CloudTrail Lake concepts and terminology",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-lake-concepts.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "CloudTrail Lake availability change",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-lake-service-availability-change.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/security/aws-cloudtrail-lake.md",
+      "skos:altLabel": [
+        "CloudTrail Lake"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:aws-cloudtrail"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:aws-config"
+        },
+        {
+          "@id": "kt:aws-audit-manager"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:aws-cloudtrail"
+        }
+      ],
+      "kto:replacedBy": [
+        {
+          "@id": "kt:amazon-cloudwatch"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:amazon-security-lake"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:amazon-athena"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:aws-lake-formation"
+        }
+      ],
+      "kto:securedBy": [
+        {
+          "@id": "kt:aws-kms"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:aws-organizations"
+        }
+      ]
+    },
+    {
       "@id": "kt:aws-cloudtrail",
       "@type": "kto:Service",
       "skos:prefLabel": "AWS CloudTrail",

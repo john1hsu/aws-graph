@@ -3282,6 +3282,28 @@
 <https://github.com/john1hsu/aws-graph/id/aws-cloudhsm> <https://github.com/john1hsu/aws-graph/ontology#scopedTo> <https://github.com/john1hsu/aws-graph/id/availability-zones> .
 <https://github.com/john1hsu/aws-graph/id/aws-cloudhsm> <https://github.com/john1hsu/aws-graph/ontology#status> "current" .
 <https://github.com/john1hsu/aws-graph/id/aws-cloudhsm> <https://github.com/john1hsu/aws-graph/ontology#verifiedOn> "2026-11-15" .
+<https://github.com/john1hsu/aws-graph/id/aws-cloudtrail-lake> <http://purl.org/dc/terms/created> "2026-12-06" .
+<https://github.com/john1hsu/aws-graph/id/aws-cloudtrail-lake> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Feature> .
+<https://github.com/john1hsu/aws-graph/id/aws-cloudtrail-lake> <http://www.w3.org/2000/01/rdf-schema#label> "AWS CloudTrail Lake" .
+<https://github.com/john1hsu/aws-graph/id/aws-cloudtrail-lake> <http://www.w3.org/2004/02/skos/core#altLabel> "CloudTrail Lake" .
+<https://github.com/john1hsu/aws-graph/id/aws-cloudtrail-lake> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/aws-graph/id/aws-cloudtrail> .
+<https://github.com/john1hsu/aws-graph/id/aws-cloudtrail-lake> <http://www.w3.org/2004/02/skos/core#definition> "A managed audit data lake inside AWS CloudTrail that stores CloudTrail events, AWS Config configuration items, Audit Manager evidence and external activity logs in immutable, columnar event data stores queried with Trino-based SQL; closed to new customers since May 31, 2026, with Amazon CloudWatch as AWS's recommended migration target." .
+<https://github.com/john1hsu/aws-graph/id/aws-cloudtrail-lake> <http://www.w3.org/2004/02/skos/core#prefLabel> "AWS CloudTrail Lake" .
+<https://github.com/john1hsu/aws-graph/id/aws-cloudtrail-lake> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/aws-graph/id/aws-audit-manager> .
+<https://github.com/john1hsu/aws-graph/id/aws-cloudtrail-lake> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/aws-graph/id/aws-config> .
+<https://github.com/john1hsu/aws-graph/id/aws-cloudtrail-lake> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/aws-cloudtrail-lake/s1> .
+<https://github.com/john1hsu/aws-graph/id/aws-cloudtrail-lake> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/aws-cloudtrail-lake/s2> .
+<https://github.com/john1hsu/aws-graph/id/aws-cloudtrail-lake> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/aws-cloudtrail-lake/s3> .
+<https://github.com/john1hsu/aws-graph/id/aws-cloudtrail-lake> <https://github.com/john1hsu/aws-graph/ontology#alternativeTo> <https://github.com/john1hsu/aws-graph/id/amazon-security-lake> .
+<https://github.com/john1hsu/aws-graph/id/aws-cloudtrail-lake> <https://github.com/john1hsu/aws-graph/ontology#configuredVia> <https://github.com/john1hsu/aws-graph/id/aws-organizations> .
+<https://github.com/john1hsu/aws-graph/id/aws-cloudtrail-lake> <https://github.com/john1hsu/aws-graph/ontology#domain> "security" .
+<https://github.com/john1hsu/aws-graph/id/aws-cloudtrail-lake> <https://github.com/john1hsu/aws-graph/ontology#integratesWith> <https://github.com/john1hsu/aws-graph/id/aws-lake-formation> .
+<https://github.com/john1hsu/aws-graph/id/aws-cloudtrail-lake> <https://github.com/john1hsu/aws-graph/ontology#partOf> <https://github.com/john1hsu/aws-graph/id/aws-cloudtrail> .
+<https://github.com/john1hsu/aws-graph/id/aws-cloudtrail-lake> <https://github.com/john1hsu/aws-graph/ontology#queriedWith> <https://github.com/john1hsu/aws-graph/id/amazon-athena> .
+<https://github.com/john1hsu/aws-graph/id/aws-cloudtrail-lake> <https://github.com/john1hsu/aws-graph/ontology#replacedBy> <https://github.com/john1hsu/aws-graph/id/amazon-cloudwatch> .
+<https://github.com/john1hsu/aws-graph/id/aws-cloudtrail-lake> <https://github.com/john1hsu/aws-graph/ontology#securedBy> <https://github.com/john1hsu/aws-graph/id/aws-kms> .
+<https://github.com/john1hsu/aws-graph/id/aws-cloudtrail-lake> <https://github.com/john1hsu/aws-graph/ontology#status> "closed-to-new-customers" .
+<https://github.com/john1hsu/aws-graph/id/aws-cloudtrail-lake> <https://github.com/john1hsu/aws-graph/ontology#verifiedOn> "2026-12-06" .
 <https://github.com/john1hsu/aws-graph/id/aws-cloudtrail> <http://purl.org/dc/terms/created> "2026-11-08" .
 <https://github.com/john1hsu/aws-graph/id/aws-cloudtrail> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Service> .
 <https://github.com/john1hsu/aws-graph/id/aws-cloudtrail> <http://www.w3.org/2000/01/rdf-schema#label> "AWS CloudTrail" .
@@ -12625,6 +12647,21 @@
 <https://github.com/john1hsu/aws-graph/id/source/aws-cloudhsm/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
 <https://github.com/john1hsu/aws-graph/id/source/aws-cloudhsm/s6> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/aws-graph/id/source/aws-cloudhsm/s6> <https://schema.org/url> "https://aws.amazon.com/compliance/services-in-scope/FedRAMP/" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-cloudtrail-lake/s1> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-cloudtrail-lake/s1> <http://purl.org/dc/terms/title> "Working with AWS CloudTrail Lake" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-cloudtrail-lake/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/aws-cloudtrail-lake/s1> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-cloudtrail-lake/s1> <https://schema.org/url> "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-lake.html" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-cloudtrail-lake/s2> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-cloudtrail-lake/s2> <http://purl.org/dc/terms/title> "CloudTrail Lake concepts and terminology" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-cloudtrail-lake/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/aws-cloudtrail-lake/s2> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-cloudtrail-lake/s2> <https://schema.org/url> "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-lake-concepts.html" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-cloudtrail-lake/s3> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-cloudtrail-lake/s3> <http://purl.org/dc/terms/title> "CloudTrail Lake availability change" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-cloudtrail-lake/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/aws-cloudtrail-lake/s3> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-cloudtrail-lake/s3> <https://schema.org/url> "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-lake-service-availability-change.html" .
 <https://github.com/john1hsu/aws-graph/id/source/aws-cloudtrail/s1> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
 <https://github.com/john1hsu/aws-graph/id/source/aws-cloudtrail/s1> <http://purl.org/dc/terms/title> "What Is AWS CloudTrail?" .
 <https://github.com/john1hsu/aws-graph/id/source/aws-cloudtrail/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .

@@ -2896,6 +2896,24 @@
     ]
   },
   {
+    "id": "kt:aws-cloudtrail-lake",
+    "title": "AWS CloudTrail Lake",
+    "aliases": [
+      "CloudTrail Lake"
+    ],
+    "type": "Feature",
+    "domain": "security",
+    "file": "articles/security/aws-cloudtrail-lake.md",
+    "created": "2026-12-06",
+    "verified": "2026-12-06",
+    "status": "closed-to-new-customers",
+    "source_urls": [
+      "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-lake.html",
+      "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-lake-concepts.html",
+      "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-lake-service-availability-change.html"
+    ]
+  },
+  {
     "id": "kt:aws-codebuild",
     "title": "AWS CodeBuild",
     "aliases": [
