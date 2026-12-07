@@ -296,13 +296,15 @@
 <https://github.com/john1hsu/aws-graph/id/amazon-bedrock> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s4> .
 <https://github.com/john1hsu/aws-graph/id/amazon-bedrock> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s5> .
 <https://github.com/john1hsu/aws-graph/id/amazon-bedrock> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s6> .
+<https://github.com/john1hsu/aws-graph/id/amazon-bedrock> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s7> .
+<https://github.com/john1hsu/aws-graph/id/amazon-bedrock> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s8> .
 <https://github.com/john1hsu/aws-graph/id/amazon-bedrock> <https://github.com/john1hsu/aws-graph/ontology#alternativeTo> <https://github.com/john1hsu/aws-graph/id/amazon-sagemaker-ai> .
 <https://github.com/john1hsu/aws-graph/id/amazon-bedrock> <https://github.com/john1hsu/aws-graph/ontology#coveredBy> <https://github.com/john1hsu/aws-graph/id/aws-certified-ai-practitioner> .
 <https://github.com/john1hsu/aws-graph/id/amazon-bedrock> <https://github.com/john1hsu/aws-graph/ontology#domain> "ai-and-ml" .
 <https://github.com/john1hsu/aws-graph/id/amazon-bedrock> <https://github.com/john1hsu/aws-graph/ontology#governedBy> <https://github.com/john1hsu/aws-graph/id/service-control-policies> .
 <https://github.com/john1hsu/aws-graph/id/amazon-bedrock> <https://github.com/john1hsu/aws-graph/ontology#monitoredBy> <https://github.com/john1hsu/aws-graph/id/aws-cloudtrail> .
 <https://github.com/john1hsu/aws-graph/id/amazon-bedrock> <https://github.com/john1hsu/aws-graph/ontology#status> "current" .
-<https://github.com/john1hsu/aws-graph/id/amazon-bedrock> <https://github.com/john1hsu/aws-graph/ontology#verifiedOn> "2026-11-08" .
+<https://github.com/john1hsu/aws-graph/id/amazon-bedrock> <https://github.com/john1hsu/aws-graph/ontology#verifiedOn> "2026-12-07" .
 <https://github.com/john1hsu/aws-graph/id/amazon-cloudfront> <http://purl.org/dc/terms/created> "2026-11-08" .
 <https://github.com/john1hsu/aws-graph/id/amazon-cloudfront> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Service> .
 <https://github.com/john1hsu/aws-graph/id/amazon-cloudfront> <http://www.w3.org/2000/01/rdf-schema#label> "Amazon CloudFront" .
@@ -2831,7 +2833,7 @@
 <https://github.com/john1hsu/aws-graph/id/aws-certified-ai-practitioner> <https://github.com/john1hsu/aws-graph/ontology#contrastsWith> <https://github.com/john1hsu/aws-graph/id/aws-certified-cloud-practitioner> .
 <https://github.com/john1hsu/aws-graph/id/aws-certified-ai-practitioner> <https://github.com/john1hsu/aws-graph/ontology#domain> "certifications" .
 <https://github.com/john1hsu/aws-graph/id/aws-certified-ai-practitioner> <https://github.com/john1hsu/aws-graph/ontology#status> "current" .
-<https://github.com/john1hsu/aws-graph/id/aws-certified-ai-practitioner> <https://github.com/john1hsu/aws-graph/ontology#verifiedOn> "2026-11-08" .
+<https://github.com/john1hsu/aws-graph/id/aws-certified-ai-practitioner> <https://github.com/john1hsu/aws-graph/ontology#verifiedOn> "2026-12-07" .
 <https://github.com/john1hsu/aws-graph/id/aws-certified-cloud-practitioner> <http://purl.org/dc/terms/created> "2026-11-09" .
 <https://github.com/john1hsu/aws-graph/id/aws-certified-cloud-practitioner> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Certification> .
 <https://github.com/john1hsu/aws-graph/id/aws-certified-cloud-practitioner> <http://www.w3.org/2000/01/rdf-schema#label> "AWS Certified Cloud Practitioner" .
@@ -9021,17 +9023,17 @@
 <https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s2> <http://purl.org/dc/terms/title> "Amazon Bedrock or Amazon SageMaker AI? - AWS Decision Guides" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s2> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
-<https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s2> <https://schema.org/url> "https://docs.aws.amazon.com/decision-guides/latest/decision-guides/bedrock-or-sagemaker.html" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s2> <https://schema.org/url> "https://docs.aws.amazon.com/decision-guides/latest/bedrock-or-sagemaker/bedrock-or-sagemaker.html" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s3> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s3> <http://purl.org/dc/terms/title> "Amazon Bedrock Pricing" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s3> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s3> <https://schema.org/url> "https://aws.amazon.com/bedrock/pricing/" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s4> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
-<https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s4> <http://purl.org/dc/terms/title> "Route model inference requests across AWS Regions with cross-Region inference" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s4> <http://purl.org/dc/terms/title> "Global cross-Region inference - Amazon Bedrock" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s4> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
-<https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s4> <https://schema.org/url> "https://docs.aws.amazon.com/bedrock/latest/userguide/cross-region-inference.html" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s4> <https://schema.org/url> "https://docs.aws.amazon.com/bedrock/latest/userguide/global-cross-region-inference.html" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s5> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s5> <http://purl.org/dc/terms/title> "Amazon Bedrock - Generative AI inference architecture and best practices on AWS (AWS Prescriptive Guidance)" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
@@ -9042,6 +9044,16 @@
 <https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s6> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s6> <https://schema.org/url> "https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/aif-01-in-scope-services.html" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s7> <http://purl.org/dc/terms/publisher> "Amazon Web Services (AWS News Blog)" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s7> <http://purl.org/dc/terms/title> "AWS builds for more ambitious agents" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s7> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s7> <https://schema.org/url> "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s8> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s8> <http://purl.org/dc/terms/title> "Amazon Bedrock On-Demand Tiers" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s8> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-bedrock/s8> <https://schema.org/url> "https://aws.amazon.com/bedrock/service-tiers/" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-cloudfront/s1> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-cloudfront/s1> <http://purl.org/dc/terms/title> "How CloudFront delivers content - Amazon CloudFront" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-cloudfront/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
@@ -12163,10 +12175,10 @@
 <https://github.com/john1hsu/aws-graph/id/source/aws-certified-ai-practitioner/s5> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/aws-graph/id/source/aws-certified-ai-practitioner/s5> <https://schema.org/url> "https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01-domain3.html" .
 <https://github.com/john1hsu/aws-graph/id/source/aws-certified-ai-practitioner/s6> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
-<https://github.com/john1hsu/aws-graph/id/source/aws-certified-ai-practitioner/s6> <http://purl.org/dc/terms/title> "Revisions - AWS Certified AI Practitioner" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-certified-ai-practitioner/s6> <http://purl.org/dc/terms/title> "AWS Certified AI Practitioner - Exam Guide (AIF-C01) (PDF)" .
 <https://github.com/john1hsu/aws-graph/id/source/aws-certified-ai-practitioner/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
 <https://github.com/john1hsu/aws-graph/id/source/aws-certified-ai-practitioner/s6> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-learning" .
-<https://github.com/john1hsu/aws-graph/id/source/aws-certified-ai-practitioner/s6> <https://schema.org/url> "https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/aif-01-revisions.html" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-certified-ai-practitioner/s6> <https://schema.org/url> "https://docs.aws.amazon.com/pdfs/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.pdf" .
 <https://github.com/john1hsu/aws-graph/id/source/aws-certified-cloud-practitioner/s1> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
 <https://github.com/john1hsu/aws-graph/id/source/aws-certified-cloud-practitioner/s1> <http://purl.org/dc/terms/title> "AWS Certified Cloud Practitioner - Exam Guide (CLF-C02)" .
 <https://github.com/john1hsu/aws-graph/id/source/aws-certified-cloud-practitioner/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .

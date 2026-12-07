@@ -139,15 +139,17 @@
     "domain": "ai-and-ml",
     "file": "articles/ai-and-ml/amazon-bedrock.md",
     "created": "2026-11-08",
-    "verified": "2026-11-08",
+    "verified": "2026-12-07",
     "status": "current",
     "source_urls": [
       "https://aws.amazon.com/bedrock/faqs/",
-      "https://docs.aws.amazon.com/decision-guides/latest/decision-guides/bedrock-or-sagemaker.html",
+      "https://docs.aws.amazon.com/decision-guides/latest/bedrock-or-sagemaker/bedrock-or-sagemaker.html",
       "https://aws.amazon.com/bedrock/pricing/",
-      "https://docs.aws.amazon.com/bedrock/latest/userguide/cross-region-inference.html",
+      "https://docs.aws.amazon.com/bedrock/latest/userguide/global-cross-region-inference.html",
       "https://docs.aws.amazon.com/prescriptive-guidance/latest/gen-ai-inference-architecture-and-best-practices-on-aws/amazon-bedrock.html",
-      "https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/aif-01-in-scope-services.html"
+      "https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/aif-01-in-scope-services.html",
+      "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+      "https://aws.amazon.com/bedrock/service-tiers/"
     ]
   },
   {
@@ -2459,7 +2461,7 @@
     "domain": "certifications",
     "file": "articles/certifications/aws-certified-ai-practitioner.md",
     "created": "2026-11-08",
-    "verified": "2026-11-08",
+    "verified": "2026-12-07",
     "status": "current",
     "source_urls": [
       "https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html",
@@ -2467,7 +2469,7 @@
       "https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/aif-01-in-scope-services.html",
       "https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01-domain2.html",
       "https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01-domain3.html",
-      "https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/aif-01-revisions.html"
+      "https://docs.aws.amazon.com/pdfs/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.pdf"
     ]
   },
   {

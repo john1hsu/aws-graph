@@ -503,7 +503,7 @@
       "skos:definition": "AWS's fully managed, serverless service for building generative AI applications and agents on foundation models from Amazon and third-party providers through a single API, with built-in retrieval, guardrails, customization and tiered per-token pricing.",
       "kto:domain": "ai-and-ml",
       "dcterms:created": "2026-11-08",
-      "kto:verifiedOn": "2026-11-08",
+      "kto:verifiedOn": "2026-12-07",
       "kto:status": "current",
       "prov:wasDerivedFrom": [
         {
@@ -515,7 +515,7 @@
         {
           "dcterms:title": "Amazon Bedrock or Amazon SageMaker AI? - AWS Decision Guides",
           "dcterms:publisher": "Amazon Web Services",
-          "schema:url": "https://docs.aws.amazon.com/decision-guides/latest/decision-guides/bedrock-or-sagemaker.html",
+          "schema:url": "https://docs.aws.amazon.com/decision-guides/latest/bedrock-or-sagemaker/bedrock-or-sagemaker.html",
           "kto:sourceType": "official-docs"
         },
         {
@@ -525,9 +525,9 @@
           "kto:sourceType": "official-docs"
         },
         {
-          "dcterms:title": "Route model inference requests across AWS Regions with cross-Region inference",
+          "dcterms:title": "Global cross-Region inference - Amazon Bedrock",
           "dcterms:publisher": "Amazon Web Services",
-          "schema:url": "https://docs.aws.amazon.com/bedrock/latest/userguide/cross-region-inference.html",
+          "schema:url": "https://docs.aws.amazon.com/bedrock/latest/userguide/global-cross-region-inference.html",
           "kto:sourceType": "official-docs"
         },
         {
@@ -541,6 +541,18 @@
           "dcterms:publisher": "Amazon Web Services",
           "schema:url": "https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/aif-01-in-scope-services.html",
           "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "AWS builds for more ambitious agents",
+          "dcterms:publisher": "Amazon Web Services (AWS News Blog)",
+          "schema:url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Amazon Bedrock On-Demand Tiers",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://aws.amazon.com/bedrock/service-tiers/",
+          "kto:sourceType": "official-docs"
         }
       ],
       "kto:file": "articles/ai-and-ml/amazon-bedrock.md",
@@ -5579,7 +5591,7 @@
       "skos:definition": "AWS's foundational-level certification (exam AIF-C01) validating a conceptual understanding of AI, machine learning and generative AI, and of which AWS AI services fit which business use cases, for people who use rather than build AI/ML solutions.",
       "kto:domain": "certifications",
       "dcterms:created": "2026-11-08",
-      "kto:verifiedOn": "2026-11-08",
+      "kto:verifiedOn": "2026-12-07",
       "kto:status": "current",
       "prov:wasDerivedFrom": [
         {
@@ -5613,9 +5625,9 @@
           "kto:sourceType": "official-learning"
         },
         {
-          "dcterms:title": "Revisions - AWS Certified AI Practitioner",
+          "dcterms:title": "AWS Certified AI Practitioner - Exam Guide (AIF-C01) (PDF)",
           "dcterms:publisher": "Amazon Web Services",
-          "schema:url": "https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/aif-01-revisions.html",
+          "schema:url": "https://docs.aws.amazon.com/pdfs/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.pdf",
           "kto:sourceType": "official-learning"
         }
       ],
