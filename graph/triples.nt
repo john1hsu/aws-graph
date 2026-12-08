@@ -5281,6 +5281,29 @@
 <https://github.com/john1hsu/aws-graph/id/aws-shield> <https://github.com/john1hsu/aws-graph/ontology#monitoredBy> <https://github.com/john1hsu/aws-graph/id/amazon-cloudwatch> .
 <https://github.com/john1hsu/aws-graph/id/aws-shield> <https://github.com/john1hsu/aws-graph/ontology#status> "current" .
 <https://github.com/john1hsu/aws-graph/id/aws-shield> <https://github.com/john1hsu/aws-graph/ontology#verifiedOn> "2026-11-15" .
+<https://github.com/john1hsu/aws-graph/id/aws-sign-in> <http://purl.org/dc/terms/created> "2026-12-08" .
+<https://github.com/john1hsu/aws-graph/id/aws-sign-in> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Service> .
+<https://github.com/john1hsu/aws-graph/id/aws-sign-in> <http://www.w3.org/2000/01/rdf-schema#label> "AWS Sign-In" .
+<https://github.com/john1hsu/aws-graph/id/aws-sign-in> <http://www.w3.org/2004/02/skos/core#altLabel> "AWS login" .
+<https://github.com/john1hsu/aws-graph/id/aws-sign-in> <http://www.w3.org/2004/02/skos/core#altLabel> "AWS sign-in" .
+<https://github.com/john1hsu/aws-graph/id/aws-sign-in> <http://www.w3.org/2004/02/skos/core#altLabel> "aws login" .
+<https://github.com/john1hsu/aws-graph/id/aws-sign-in> <http://www.w3.org/2004/02/skos/core#altLabel> "signin.aws" .
+<https://github.com/john1hsu/aws-graph/id/aws-sign-in> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/aws-graph/id/aws-iam> .
+<https://github.com/john1hsu/aws-graph/id/aws-sign-in> <http://www.w3.org/2004/02/skos/core#definition> "The AWS service that authenticates people into AWS, routing each user type (root user, IAM user, IAM Identity Center user, federated identity or AWS Builder ID) to its own sign-in path, and since November 2025 also issuing short-lived CLI and SDK credentials from console sign-in through `aws login`." .
+<https://github.com/john1hsu/aws-graph/id/aws-sign-in> <http://www.w3.org/2004/02/skos/core#prefLabel> "AWS Sign-In" .
+<https://github.com/john1hsu/aws-graph/id/aws-sign-in> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/aws-graph/id/iam-users> .
+<https://github.com/john1hsu/aws-graph/id/aws-sign-in> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/aws-sign-in/s1> .
+<https://github.com/john1hsu/aws-graph/id/aws-sign-in> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/aws-sign-in/s2> .
+<https://github.com/john1hsu/aws-graph/id/aws-sign-in> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/aws-sign-in/s3> .
+<https://github.com/john1hsu/aws-graph/id/aws-sign-in> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/aws-sign-in/s4> .
+<https://github.com/john1hsu/aws-graph/id/aws-sign-in> <https://github.com/john1hsu/aws-graph/ontology#domain> "identity-and-access" .
+<https://github.com/john1hsu/aws-graph/id/aws-sign-in> <https://github.com/john1hsu/aws-graph/ontology#enables> <https://github.com/john1hsu/aws-graph/id/aws-cli> .
+<https://github.com/john1hsu/aws-graph/id/aws-sign-in> <https://github.com/john1hsu/aws-graph/ontology#governedBy> <https://github.com/john1hsu/aws-graph/id/service-control-policies> .
+<https://github.com/john1hsu/aws-graph/id/aws-sign-in> <https://github.com/john1hsu/aws-graph/ontology#hasPart> <https://github.com/john1hsu/aws-graph/id/aws-builder-id> .
+<https://github.com/john1hsu/aws-graph/id/aws-sign-in> <https://github.com/john1hsu/aws-graph/ontology#integratesWith> <https://github.com/john1hsu/aws-graph/id/iam-identity-center> .
+<https://github.com/john1hsu/aws-graph/id/aws-sign-in> <https://github.com/john1hsu/aws-graph/ontology#monitoredBy> <https://github.com/john1hsu/aws-graph/id/aws-cloudtrail> .
+<https://github.com/john1hsu/aws-graph/id/aws-sign-in> <https://github.com/john1hsu/aws-graph/ontology#status> "current" .
+<https://github.com/john1hsu/aws-graph/id/aws-sign-in> <https://github.com/john1hsu/aws-graph/ontology#verifiedOn> "2026-12-08" .
 <https://github.com/john1hsu/aws-graph/id/aws-site-to-site-vpn> <http://purl.org/dc/terms/created> "2026-11-17" .
 <https://github.com/john1hsu/aws-graph/id/aws-site-to-site-vpn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Service> .
 <https://github.com/john1hsu/aws-graph/id/aws-site-to-site-vpn> <http://www.w3.org/2000/01/rdf-schema#label> "AWS Site-to-Site VPN" .
@@ -15159,6 +15182,26 @@
 <https://github.com/john1hsu/aws-graph/id/source/aws-shield/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
 <https://github.com/john1hsu/aws-graph/id/source/aws-shield/s8> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/aws-graph/id/source/aws-shield/s8> <https://schema.org/url> "https://docs.aws.amazon.com/fr_fr/aws-certification/latest/userguide/clf-02-in-scope-services.html" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-sign-in/s1> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-sign-in/s1> <http://purl.org/dc/terms/title> "Determine your user type - AWS Sign-In" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-sign-in/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/aws-sign-in/s1> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-sign-in/s1> <https://schema.org/url> "https://docs.aws.amazon.com/signin/latest/userguide/user-types-list.html" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-sign-in/s2> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-sign-in/s2> <http://purl.org/dc/terms/title> "Sign in through the AWS Command Line Interface - AWS Sign-In" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-sign-in/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/aws-sign-in/s2> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-sign-in/s2> <https://schema.org/url> "https://docs.aws.amazon.com/signin/latest/userguide/command-line-sign-in.html" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-sign-in/s3> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-sign-in/s3> <http://purl.org/dc/terms/title> "AWS enables developers to use console credentials for AWS CLI and SDK authentication" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-sign-in/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/aws-sign-in/s3> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-sign-in/s3> <https://schema.org/url> "https://aws.amazon.com/about-aws/whats-new/2025/11/console-credentials-aws-cli-sdk-authentication" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-sign-in/s4> <http://purl.org/dc/terms/publisher> "AWS Security Blog" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-sign-in/s4> <http://purl.org/dc/terms/title> "Simplified developer access to AWS with 'aws login'" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-sign-in/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/aws-sign-in/s4> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/aws-graph/id/source/aws-sign-in/s4> <https://schema.org/url> "https://aws.amazon.com/blogs/security/simplified-developer-access-to-aws-with-aws-login" .
 <https://github.com/john1hsu/aws-graph/id/source/aws-site-to-site-vpn/s1> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
 <https://github.com/john1hsu/aws-graph/id/source/aws-site-to-site-vpn/s1> <http://purl.org/dc/terms/title> "What is AWS Site-to-Site VPN? - AWS Site-to-Site VPN User Guide" .
 <https://github.com/john1hsu/aws-graph/id/source/aws-site-to-site-vpn/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .

@@ -32,6 +32,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:aws-app-runner` | `kt:aws-container-services` |
 | `kt:aws-auto-scaling` | `kt:amazon-ec2-auto-scaling` |
 | `kt:aws-capabilities-by-region` | `kt:aws-region-selection` |
+| `kt:aws-cli` | `kt:aws-sign-in` |
 | `kt:aws-client-vpn` | `kt:aws-site-to-site-vpn` |
 | `kt:aws-codecommit` | `kt:aws-developer-tools` |
 | `kt:aws-config-quotas` | `kt:aws-config` |
@@ -47,7 +48,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:aws-security-hub-cspm` | `kt:aws-security-hub` |
 | `kt:aws-security-incident-response` | `kt:aws-support-plans` |
 | `kt:aws-service-catalog-appregistry` | `kt:aws-well-architected-tool` |
-| `kt:aws-sign-in` | `kt:aws-builder-id` |
 | `kt:aws-sustainability-console` | `kt:sustainability-pillar` |
 | `kt:aws-well-architected-agent` | `kt:aws-well-architected-tool` |
 | `kt:big-bang-rewrite` | `kt:strangler-fig-pattern` |

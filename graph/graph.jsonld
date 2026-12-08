@@ -19944,6 +19944,84 @@
       ]
     },
     {
+      "@id": "kt:aws-sign-in",
+      "@type": "kto:Service",
+      "skos:prefLabel": "AWS Sign-In",
+      "skos:definition": "The AWS service that authenticates people into AWS, routing each user type (root user, IAM user, IAM Identity Center user, federated identity or AWS Builder ID) to its own sign-in path, and since November 2025 also issuing short-lived CLI and SDK credentials from console sign-in through `aws login`.",
+      "kto:domain": "identity-and-access",
+      "dcterms:created": "2026-12-08",
+      "kto:verifiedOn": "2026-12-08",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Determine your user type - AWS Sign-In",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/signin/latest/userguide/user-types-list.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Sign in through the AWS Command Line Interface - AWS Sign-In",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/signin/latest/userguide/command-line-sign-in.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "AWS enables developers to use console credentials for AWS CLI and SDK authentication",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://aws.amazon.com/about-aws/whats-new/2025/11/console-credentials-aws-cli-sdk-authentication",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Simplified developer access to AWS with 'aws login'",
+          "dcterms:publisher": "AWS Security Blog",
+          "schema:url": "https://aws.amazon.com/blogs/security/simplified-developer-access-to-aws-with-aws-login",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/identity-and-access/aws-sign-in.md",
+      "skos:altLabel": [
+        "AWS sign-in",
+        "signin.aws",
+        "AWS login",
+        "aws login"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:aws-iam"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:iam-users"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:aws-builder-id"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:iam-identity-center"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:aws-cli"
+        }
+      ],
+      "kto:monitoredBy": [
+        {
+          "@id": "kt:aws-cloudtrail"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:service-control-policies"
+        }
+      ]
+    },
+    {
       "@id": "kt:aws-sts",
       "@type": "kto:Service",
       "skos:prefLabel": "AWS Security Token Service",

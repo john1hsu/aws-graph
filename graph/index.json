@@ -4596,6 +4596,28 @@
     ]
   },
   {
+    "id": "kt:aws-sign-in",
+    "title": "AWS Sign-In",
+    "aliases": [
+      "AWS sign-in",
+      "signin.aws",
+      "AWS login",
+      "aws login"
+    ],
+    "type": "Service",
+    "domain": "identity-and-access",
+    "file": "articles/identity-and-access/aws-sign-in.md",
+    "created": "2026-12-08",
+    "verified": "2026-12-08",
+    "status": "current",
+    "source_urls": [
+      "https://docs.aws.amazon.com/signin/latest/userguide/user-types-list.html",
+      "https://docs.aws.amazon.com/signin/latest/userguide/command-line-sign-in.html",
+      "https://aws.amazon.com/about-aws/whats-new/2025/11/console-credentials-aws-cli-sdk-authentication",
+      "https://aws.amazon.com/blogs/security/simplified-developer-access-to-aws-with-aws-login"
+    ]
+  },
+  {
     "id": "kt:aws-site-to-site-vpn",
     "title": "AWS Site-to-Site VPN",
     "aliases": [
