@@ -282,7 +282,7 @@
     "domain": "networking-and-content-delivery",
     "file": "articles/networking-and-content-delivery/amazon-cloudfront.md",
     "created": "2026-11-08",
-    "verified": "2026-11-08",
+    "verified": "2026-12-09",
     "status": "current",
     "source_urls": [
       "https://docs.aws.amazon.com/nl_nl/AmazonCloudFront/latest/DeveloperGuide/HowCloudFrontWorks.html",
@@ -1389,7 +1389,7 @@
     "domain": "networking-and-content-delivery",
     "file": "articles/networking-and-content-delivery/amazon-route-53.md",
     "created": "2026-11-09",
-    "verified": "2026-11-09",
+    "verified": "2026-12-09",
     "status": "current",
     "source_urls": [
       "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-policy.html",

@@ -80,8 +80,8 @@
 
 ## By month verified (oldest = most likely stale)
 
-- 2026-11: 314
-- 2026-12: 9
+- 2026-11: 312
+- 2026-12: 11
 
 ## By status
 

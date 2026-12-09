@@ -22963,7 +22963,7 @@
       "skos:definition": "AWS's global content delivery network (CDN), which caches and serves content and APIs from edge points of presence and regional edge caches close to viewers, with origins such as Amazon S3 or HTTP servers, edge compute, and pay-as-you-go or flat-rate pricing.",
       "kto:domain": "networking-and-content-delivery",
       "dcterms:created": "2026-11-08",
-      "kto:verifiedOn": "2026-11-08",
+      "kto:verifiedOn": "2026-12-09",
       "kto:status": "current",
       "prov:wasDerivedFrom": [
         {
@@ -23051,7 +23051,7 @@
       "skos:definition": "AWS's managed DNS service: authoritative DNS hosting in public and private hosted zones with routing policies (weighted, latency, failover, geolocation and more), health checks, domain registration, and resolver services for VPC and hybrid DNS.",
       "kto:domain": "networking-and-content-delivery",
       "dcterms:created": "2026-11-09",
-      "kto:verifiedOn": "2026-11-09",
+      "kto:verifiedOn": "2026-12-09",
       "kto:status": "current",
       "prov:wasDerivedFrom": [
         {
