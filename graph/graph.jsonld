@@ -25353,6 +25353,98 @@
       ]
     },
     {
+      "@id": "kt:bsi-c5",
+      "@type": "kto:ComplianceProgram",
+      "skos:prefLabel": "BSI C5",
+      "skos:definition": "The German Federal Office for Information Security (BSI) criteria catalogue that sets minimum security requirements for cloud services; AWS holds an annual C5 Type 2 attestation from independent auditors, covering named European Regions and a listed set of services, which customers download from AWS Artifact.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-10",
+      "kto:verifiedOn": "2026-12-10",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Cloud Computing Compliance Criteria Catalogue (C5)",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://aws.amazon.com/compliance/bsi-c5/",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "AWS Services in Scope by Compliance Program: C5",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://aws.amazon.com/compliance/services-in-scope/C5/",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "AWS achieves 2025 C5 Type 2 attestation report with 183 services in scope",
+          "dcterms:publisher": "Amazon Web Services (AWS Security Blog)",
+          "schema:url": "https://aws.amazon.com/blogs/security/aws-achieves-2025-c5-type-2-attestation-report-with-183-services-in-scope",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Cloud Computing Compliance Criteria Catalogue (C5)",
+          "dcterms:publisher": "Federal Office for Information Security (BSI)",
+          "schema:url": "https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Cloud-Computing/Kriterienkatalog-C5/kriterienkatalog-c5.html",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "C5:2020",
+          "dcterms:publisher": "Federal Office for Information Security (BSI)",
+          "schema:url": "https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Cloud-Computing/Kriterienkatalog-C5/C5_AktuelleVersion/C5_AktuelleVersion.html",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Minimum requirements for security of cloud services",
+          "dcterms:publisher": "KPMG Germany",
+          "schema:url": "https://kpmg.com/de/en/insights/digital-transformation/cloud-transformation/minimum-requirements-for-security-of-cloud-services.html",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/bsi-c5.md",
+      "skos:altLabel": [
+        "C5",
+        "Cloud Computing Compliance Criteria Catalogue",
+        "BSI C5 on AWS",
+        "AWS C5 attestation",
+        "C5:2020",
+        "C5:2026",
+        "Kriterienkatalog C5"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:aws-compliance-programs"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:aws-european-sovereign-cloud"
+        },
+        {
+          "@id": "kt:data-residency-on-aws"
+        },
+        {
+          "@id": "kt:aws-artifact"
+        },
+        {
+          "@id": "kt:aws-regions"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:shared-responsibility-model"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:aws-artifact"
+        }
+      ],
+      "kto:scopedTo": [
+        {
+          "@id": "kt:aws-regions"
+        }
+      ]
+    },
+    {
       "@id": "kt:cjis-on-aws",
       "@type": "kto:ComplianceProgram",
       "skos:prefLabel": "CJIS on AWS",

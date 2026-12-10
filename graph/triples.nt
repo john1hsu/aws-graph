@@ -5962,6 +5962,35 @@
 <https://github.com/john1hsu/aws-graph/id/bottlerocket> <https://github.com/john1hsu/aws-graph/ontology#usedBy> <https://github.com/john1hsu/aws-graph/id/amazon-ecs> .
 <https://github.com/john1hsu/aws-graph/id/bottlerocket> <https://github.com/john1hsu/aws-graph/ontology#usedBy> <https://github.com/john1hsu/aws-graph/id/amazon-eks> .
 <https://github.com/john1hsu/aws-graph/id/bottlerocket> <https://github.com/john1hsu/aws-graph/ontology#verifiedOn> "2026-11-17" .
+<https://github.com/john1hsu/aws-graph/id/bsi-c5> <http://purl.org/dc/terms/created> "2026-12-10" .
+<https://github.com/john1hsu/aws-graph/id/bsi-c5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#ComplianceProgram> .
+<https://github.com/john1hsu/aws-graph/id/bsi-c5> <http://www.w3.org/2000/01/rdf-schema#label> "BSI C5" .
+<https://github.com/john1hsu/aws-graph/id/bsi-c5> <http://www.w3.org/2004/02/skos/core#altLabel> "AWS C5 attestation" .
+<https://github.com/john1hsu/aws-graph/id/bsi-c5> <http://www.w3.org/2004/02/skos/core#altLabel> "BSI C5 on AWS" .
+<https://github.com/john1hsu/aws-graph/id/bsi-c5> <http://www.w3.org/2004/02/skos/core#altLabel> "C5" .
+<https://github.com/john1hsu/aws-graph/id/bsi-c5> <http://www.w3.org/2004/02/skos/core#altLabel> "C5:2020" .
+<https://github.com/john1hsu/aws-graph/id/bsi-c5> <http://www.w3.org/2004/02/skos/core#altLabel> "C5:2026" .
+<https://github.com/john1hsu/aws-graph/id/bsi-c5> <http://www.w3.org/2004/02/skos/core#altLabel> "Cloud Computing Compliance Criteria Catalogue" .
+<https://github.com/john1hsu/aws-graph/id/bsi-c5> <http://www.w3.org/2004/02/skos/core#altLabel> "Kriterienkatalog C5" .
+<https://github.com/john1hsu/aws-graph/id/bsi-c5> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/aws-graph/id/aws-compliance-programs> .
+<https://github.com/john1hsu/aws-graph/id/bsi-c5> <http://www.w3.org/2004/02/skos/core#definition> "The German Federal Office for Information Security (BSI) criteria catalogue that sets minimum security requirements for cloud services; AWS holds an annual C5 Type 2 attestation from independent auditors, covering named European Regions and a listed set of services, which customers download from AWS Artifact." .
+<https://github.com/john1hsu/aws-graph/id/bsi-c5> <http://www.w3.org/2004/02/skos/core#prefLabel> "BSI C5" .
+<https://github.com/john1hsu/aws-graph/id/bsi-c5> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/aws-graph/id/aws-artifact> .
+<https://github.com/john1hsu/aws-graph/id/bsi-c5> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/aws-graph/id/aws-european-sovereign-cloud> .
+<https://github.com/john1hsu/aws-graph/id/bsi-c5> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/aws-graph/id/aws-regions> .
+<https://github.com/john1hsu/aws-graph/id/bsi-c5> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/aws-graph/id/data-residency-on-aws> .
+<https://github.com/john1hsu/aws-graph/id/bsi-c5> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s1> .
+<https://github.com/john1hsu/aws-graph/id/bsi-c5> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s2> .
+<https://github.com/john1hsu/aws-graph/id/bsi-c5> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s3> .
+<https://github.com/john1hsu/aws-graph/id/bsi-c5> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s4> .
+<https://github.com/john1hsu/aws-graph/id/bsi-c5> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s5> .
+<https://github.com/john1hsu/aws-graph/id/bsi-c5> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s6> .
+<https://github.com/john1hsu/aws-graph/id/bsi-c5> <https://github.com/john1hsu/aws-graph/ontology#configuredVia> <https://github.com/john1hsu/aws-graph/id/aws-artifact> .
+<https://github.com/john1hsu/aws-graph/id/bsi-c5> <https://github.com/john1hsu/aws-graph/ontology#domain> "public-sector-and-compliance" .
+<https://github.com/john1hsu/aws-graph/id/bsi-c5> <https://github.com/john1hsu/aws-graph/ontology#governedBy> <https://github.com/john1hsu/aws-graph/id/shared-responsibility-model> .
+<https://github.com/john1hsu/aws-graph/id/bsi-c5> <https://github.com/john1hsu/aws-graph/ontology#scopedTo> <https://github.com/john1hsu/aws-graph/id/aws-regions> .
+<https://github.com/john1hsu/aws-graph/id/bsi-c5> <https://github.com/john1hsu/aws-graph/ontology#status> "current" .
+<https://github.com/john1hsu/aws-graph/id/bsi-c5> <https://github.com/john1hsu/aws-graph/ontology#verifiedOn> "2026-12-10" .
 <https://github.com/john1hsu/aws-graph/id/canary-deployments> <http://purl.org/dc/terms/created> "2026-11-18" .
 <https://github.com/john1hsu/aws-graph/id/canary-deployments> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Pattern> .
 <https://github.com/john1hsu/aws-graph/id/canary-deployments> <http://www.w3.org/2000/01/rdf-schema#label> "Canary deployments" .
@@ -16017,6 +16046,36 @@
 <https://github.com/john1hsu/aws-graph/id/source/bottlerocket/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
 <https://github.com/john1hsu/aws-graph/id/source/bottlerocket/s4> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-blog" .
 <https://github.com/john1hsu/aws-graph/id/source/bottlerocket/s4> <https://schema.org/url> "https://aws.amazon.com/blogs/containers/bottlerocket-a-special-purpose-container-operating-system" .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s1> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s1> <http://purl.org/dc/terms/title> "Cloud Computing Compliance Criteria Catalogue (C5)" .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s1> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s1> <https://schema.org/url> "https://aws.amazon.com/compliance/bsi-c5/" .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s2> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s2> <http://purl.org/dc/terms/title> "AWS Services in Scope by Compliance Program: C5" .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s2> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s2> <https://schema.org/url> "https://aws.amazon.com/compliance/services-in-scope/C5/" .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s3> <http://purl.org/dc/terms/publisher> "Amazon Web Services (AWS Security Blog)" .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s3> <http://purl.org/dc/terms/title> "AWS achieves 2025 C5 Type 2 attestation report with 183 services in scope" .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s3> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s3> <https://schema.org/url> "https://aws.amazon.com/blogs/security/aws-achieves-2025-c5-type-2-attestation-report-with-183-services-in-scope" .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s4> <http://purl.org/dc/terms/publisher> "Federal Office for Information Security (BSI)" .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s4> <http://purl.org/dc/terms/title> "Cloud Computing Compliance Criteria Catalogue (C5)" .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s4> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s4> <https://schema.org/url> "https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Cloud-Computing/Kriterienkatalog-C5/kriterienkatalog-c5.html" .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s5> <http://purl.org/dc/terms/publisher> "Federal Office for Information Security (BSI)" .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s5> <http://purl.org/dc/terms/title> "C5:2020" .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s5> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s5> <https://schema.org/url> "https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Cloud-Computing/Kriterienkatalog-C5/C5_AktuelleVersion/C5_AktuelleVersion.html" .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s6> <http://purl.org/dc/terms/publisher> "KPMG Germany" .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s6> <http://purl.org/dc/terms/title> "Minimum requirements for security of cloud services" .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s6> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/aws-graph/id/source/bsi-c5/s6> <https://schema.org/url> "https://kpmg.com/de/en/insights/digital-transformation/cloud-transformation/minimum-requirements-for-security-of-cloud-services.html" .
 <https://github.com/john1hsu/aws-graph/id/source/canary-deployments/s1> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
 <https://github.com/john1hsu/aws-graph/id/source/canary-deployments/s1> <http://purl.org/dc/terms/title> "Canary deployments - Overview of Deployment Options on AWS" .
 <https://github.com/john1hsu/aws-graph/id/source/canary-deployments/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .

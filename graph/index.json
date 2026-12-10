@@ -5185,6 +5185,33 @@
     ]
   },
   {
+    "id": "kt:bsi-c5",
+    "title": "BSI C5",
+    "aliases": [
+      "C5",
+      "Cloud Computing Compliance Criteria Catalogue",
+      "BSI C5 on AWS",
+      "AWS C5 attestation",
+      "C5:2020",
+      "C5:2026",
+      "Kriterienkatalog C5"
+    ],
+    "type": "ComplianceProgram",
+    "domain": "public-sector-and-compliance",
+    "file": "articles/public-sector-and-compliance/bsi-c5.md",
+    "created": "2026-12-10",
+    "verified": "2026-12-10",
+    "status": "current",
+    "source_urls": [
+      "https://aws.amazon.com/compliance/bsi-c5/",
+      "https://aws.amazon.com/compliance/services-in-scope/C5/",
+      "https://aws.amazon.com/blogs/security/aws-achieves-2025-c5-type-2-attestation-report-with-183-services-in-scope",
+      "https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Cloud-Computing/Kriterienkatalog-C5/kriterienkatalog-c5.html",
+      "https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Cloud-Computing/Kriterienkatalog-C5/C5_AktuelleVersion/C5_AktuelleVersion.html",
+      "https://kpmg.com/de/en/insights/digital-transformation/cloud-transformation/minimum-requirements-for-security-of-cloud-services.html"
+    ]
+  },
+  {
     "id": "kt:canary-deployments",
     "title": "Canary deployments",
     "aliases": [
