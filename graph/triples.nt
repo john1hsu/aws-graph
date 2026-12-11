@@ -346,6 +346,7 @@
 <https://github.com/john1hsu/aws-graph/id/amazon-cloudwatch> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-cloudwatch/s5> .
 <https://github.com/john1hsu/aws-graph/id/amazon-cloudwatch> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-cloudwatch/s6> .
 <https://github.com/john1hsu/aws-graph/id/amazon-cloudwatch> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-cloudwatch/s7> .
+<https://github.com/john1hsu/aws-graph/id/amazon-cloudwatch> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-cloudwatch/s8> .
 <https://github.com/john1hsu/aws-graph/id/amazon-cloudwatch> <https://github.com/john1hsu/aws-graph/ontology#coveredBy> <https://github.com/john1hsu/aws-graph/id/aws-certified-cloud-practitioner> .
 <https://github.com/john1hsu/aws-graph/id/amazon-cloudwatch> <https://github.com/john1hsu/aws-graph/ontology#domain> "governance-and-operations" .
 <https://github.com/john1hsu/aws-graph/id/amazon-cloudwatch> <https://github.com/john1hsu/aws-graph/ontology#governedBy> <https://github.com/john1hsu/aws-graph/id/cloudwatch-quotas> .
@@ -353,7 +354,7 @@
 <https://github.com/john1hsu/aws-graph/id/amazon-cloudwatch> <https://github.com/john1hsu/aws-graph/ontology#integratesWith> <https://github.com/john1hsu/aws-graph/id/aws-organizations> .
 <https://github.com/john1hsu/aws-graph/id/amazon-cloudwatch> <https://github.com/john1hsu/aws-graph/ontology#scopedTo> <https://github.com/john1hsu/aws-graph/id/aws-regions> .
 <https://github.com/john1hsu/aws-graph/id/amazon-cloudwatch> <https://github.com/john1hsu/aws-graph/ontology#status> "current" .
-<https://github.com/john1hsu/aws-graph/id/amazon-cloudwatch> <https://github.com/john1hsu/aws-graph/ontology#verifiedOn> "2026-11-08" .
+<https://github.com/john1hsu/aws-graph/id/amazon-cloudwatch> <https://github.com/john1hsu/aws-graph/ontology#verifiedOn> "2026-12-11" .
 <https://github.com/john1hsu/aws-graph/id/amazon-cognito> <http://purl.org/dc/terms/created> "2026-11-17" .
 <https://github.com/john1hsu/aws-graph/id/amazon-cognito> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Service> .
 <https://github.com/john1hsu/aws-graph/id/amazon-cognito> <http://www.w3.org/2000/01/rdf-schema#label> "Amazon Cognito" .
@@ -645,14 +646,13 @@
 <https://github.com/john1hsu/aws-graph/id/amazon-ec2> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/aws-graph/id/amazon-ec2-auto-scaling> .
 <https://github.com/john1hsu/aws-graph/id/amazon-ec2> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/aws-graph/id/ec2-instance-metadata-service> .
 <https://github.com/john1hsu/aws-graph/id/amazon-ec2> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/aws-graph/id/ec2-instance-types> .
+<https://github.com/john1hsu/aws-graph/id/amazon-ec2> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s10> .
 <https://github.com/john1hsu/aws-graph/id/amazon-ec2> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s1> .
 <https://github.com/john1hsu/aws-graph/id/amazon-ec2> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s2> .
-<https://github.com/john1hsu/aws-graph/id/amazon-ec2> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s3> .
 <https://github.com/john1hsu/aws-graph/id/amazon-ec2> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s4> .
-<https://github.com/john1hsu/aws-graph/id/amazon-ec2> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s5> .
-<https://github.com/john1hsu/aws-graph/id/amazon-ec2> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s6> .
 <https://github.com/john1hsu/aws-graph/id/amazon-ec2> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s7> .
 <https://github.com/john1hsu/aws-graph/id/amazon-ec2> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s8> .
+<https://github.com/john1hsu/aws-graph/id/amazon-ec2> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s9> .
 <https://github.com/john1hsu/aws-graph/id/amazon-ec2> <https://github.com/john1hsu/aws-graph/ontology#alternativeTo> <https://github.com/john1hsu/aws-graph/id/aws-lambda> .
 <https://github.com/john1hsu/aws-graph/id/amazon-ec2> <https://github.com/john1hsu/aws-graph/ontology#coveredBy> <https://github.com/john1hsu/aws-graph/id/aws-certified-cloud-practitioner> .
 <https://github.com/john1hsu/aws-graph/id/amazon-ec2> <https://github.com/john1hsu/aws-graph/ontology#domain> "compute" .
@@ -662,7 +662,7 @@
 <https://github.com/john1hsu/aws-graph/id/amazon-ec2> <https://github.com/john1hsu/aws-graph/ontology#pricedBy> <https://github.com/john1hsu/aws-graph/id/spot-instances> .
 <https://github.com/john1hsu/aws-graph/id/amazon-ec2> <https://github.com/john1hsu/aws-graph/ontology#scopedTo> <https://github.com/john1hsu/aws-graph/id/aws-regions> .
 <https://github.com/john1hsu/aws-graph/id/amazon-ec2> <https://github.com/john1hsu/aws-graph/ontology#status> "current" .
-<https://github.com/john1hsu/aws-graph/id/amazon-ec2> <https://github.com/john1hsu/aws-graph/ontology#verifiedOn> "2026-11-08" .
+<https://github.com/john1hsu/aws-graph/id/amazon-ec2> <https://github.com/john1hsu/aws-graph/ontology#verifiedOn> "2026-12-11" .
 <https://github.com/john1hsu/aws-graph/id/amazon-ecr> <http://purl.org/dc/terms/created> "2026-11-11" .
 <https://github.com/john1hsu/aws-graph/id/amazon-ecr> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Service> .
 <https://github.com/john1hsu/aws-graph/id/amazon-ecr> <http://www.w3.org/2000/01/rdf-schema#label> "Amazon Elastic Container Registry" .
@@ -9160,17 +9160,22 @@
 <https://github.com/john1hsu/aws-graph/id/source/amazon-cloudwatch/s5> <http://purl.org/dc/terms/title> "New – High-Resolution Custom Metrics and Alarms for Amazon CloudWatch" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-cloudwatch/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-cloudwatch/s5> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-blog" .
-<https://github.com/john1hsu/aws-graph/id/source/amazon-cloudwatch/s5> <https://schema.org/url> "https://aws.amazon.com/blogs/aws/new-high-resolution-custom-metrics-and-alarms-for-amazon-cloudwatch/" .
-<https://github.com/john1hsu/aws-graph/id/source/amazon-cloudwatch/s6> <http://purl.org/dc/terms/publisher> "Amazon Web Services (What's New)" .
-<https://github.com/john1hsu/aws-graph/id/source/amazon-cloudwatch/s6> <http://purl.org/dc/terms/title> "Amazon CloudWatch Omni: AI-first observability for agents and applications" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-cloudwatch/s5> <https://schema.org/url> "https://aws.amazon.com/blogs/aws/new-high-resolution-custom-metrics-and-alarms-for-amazon-cloudwatch" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-cloudwatch/s6> <http://purl.org/dc/terms/publisher> "Amazon Web Services (AWS News Blog)" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-cloudwatch/s6> <http://purl.org/dc/terms/title> "Now on Amazon CloudWatch Omni: collaborative AI-powered observability for your applications" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-cloudwatch/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-cloudwatch/s6> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-blog" .
-<https://github.com/john1hsu/aws-graph/id/source/amazon-cloudwatch/s6> <https://schema.org/url> "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-cloudwatch-omni-ai/" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-cloudwatch/s6> <https://schema.org/url> "https://aws.amazon.com/blogs/aws/introducing-amazon-cloudwatch-omni-collaborative-ai-powered-observability-for-your-applications/" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-cloudwatch/s7> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-cloudwatch/s7> <http://purl.org/dc/terms/title> "In-Scope AWS Services - AWS Certified Cloud Practitioner (CLF-C02)" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-cloudwatch/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-cloudwatch/s7> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-cloudwatch/s7> <https://schema.org/url> "https://docs.aws.amazon.com/fr_fr/aws-certification/latest/userguide/clf-02-in-scope-services.html" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-cloudwatch/s8> <http://purl.org/dc/terms/publisher> "InfoQ" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-cloudwatch/s8> <http://purl.org/dc/terms/title> "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-cloudwatch/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-cloudwatch/s8> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "news" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-cloudwatch/s8> <https://schema.org/url> "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-cognito/s1> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-cognito/s1> <http://purl.org/dc/terms/title> "What is Amazon Cognito? - Amazon Cognito" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-cognito/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
@@ -9511,6 +9516,11 @@
 <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2-auto-scaling/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2-auto-scaling/s8> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-blog" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2-auto-scaling/s8> <https://schema.org/url> "https://aws.amazon.com/about-aws/whats-new/2025/11/ec2-auto-scaling-synchronous-api-launch-instances/" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s10> <http://purl.org/dc/terms/publisher> "InfoQ" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s10> <http://purl.org/dc/terms/title> "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s10> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "news" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s10> <https://schema.org/url> "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s1> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s1> <http://purl.org/dc/terms/title> "What is Amazon EC2? - Amazon Elastic Compute Cloud" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
@@ -9521,36 +9531,26 @@
 <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s2> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s2> <https://schema.org/url> "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/instance-purchasing-options.html" .
-<https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s3> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
-<https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s3> <http://purl.org/dc/terms/title> "Amazon EC2 Pricing" .
-<https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
-<https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s3> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
-<https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s3> <https://schema.org/url> "https://aws.amazon.com/ec2/pricing/" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s4> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s4> <http://purl.org/dc/terms/title> "Amazon EC2 instance type quotas" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s4> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s4> <https://schema.org/url> "https://docs.aws.amazon.com/ec2/latest/instancetypes/ec2-instance-quotas.html" .
-<https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s5> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
-<https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s5> <http://purl.org/dc/terms/title> "Amazon EC2 instance types - Amazon Elastic Compute Cloud" .
-<https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
-<https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s5> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
-<https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s5> <https://schema.org/url> "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/instance-types.html" .
-<https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s6> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
-<https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s6> <http://purl.org/dc/terms/title> "Amazon EC2 FAQs" .
-<https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
-<https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s6> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-docs" .
-<https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s6> <https://schema.org/url> "https://aws.amazon.com/ec2/faqs/" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s7> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s7> <http://purl.org/dc/terms/title> "In-Scope AWS Services - AWS Certified Cloud Practitioner (CLF-C02)" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s7> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-learning" .
-<https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s7> <https://schema.org/url> "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/clf-02-in-scope-services.html" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s7> <https://schema.org/url> "https://docs.aws.amazon.com/fr_fr/aws-certification/latest/userguide/clf-02-in-scope-services.html" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s8> <http://purl.org/dc/terms/publisher> "Amazon Web Services (AWS News Blog)" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s8> <http://purl.org/dc/terms/title> "Top announcements of AWS re:Invent 2025" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s8> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-blog" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s8> <https://schema.org/url> "https://aws.amazon.com/blogs/aws/top-announcements-of-aws-reinvent-2025/" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s9> <http://purl.org/dc/terms/publisher> "Amazon Web Services (What's New)" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s9> <http://purl.org/dc/terms/title> "Introducing Amazon EC2 T9g instances based on Graviton5" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s9> <https://github.com/john1hsu/aws-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/aws-graph/id/source/amazon-ec2/s9> <https://schema.org/url> "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-t9g-instances-ga/" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-ecr/s10> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-ecr/s10> <http://purl.org/dc/terms/title> "In-Scope AWS Services - AWS Certified Cloud Practitioner (CLF-C02)" .
 <https://github.com/john1hsu/aws-graph/id/source/amazon-ecr/s10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/aws-graph/ontology#Source> .

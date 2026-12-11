@@ -6847,7 +6847,7 @@
       "skos:definition": "AWS's core infrastructure-as-a-service offering for launching and managing virtual servers (instances) with a chosen instance type, machine image, storage and network configuration, billed per second or discounted through commitments and spare-capacity pricing.",
       "kto:domain": "compute",
       "dcterms:created": "2026-11-08",
-      "kto:verifiedOn": "2026-11-08",
+      "kto:verifiedOn": "2026-12-11",
       "kto:status": "current",
       "prov:wasDerivedFrom": [
         {
@@ -6863,33 +6863,15 @@
           "kto:sourceType": "official-docs"
         },
         {
-          "dcterms:title": "Amazon EC2 Pricing",
-          "dcterms:publisher": "Amazon Web Services",
-          "schema:url": "https://aws.amazon.com/ec2/pricing/",
-          "kto:sourceType": "official-docs"
-        },
-        {
           "dcterms:title": "Amazon EC2 instance type quotas",
           "dcterms:publisher": "Amazon Web Services",
           "schema:url": "https://docs.aws.amazon.com/ec2/latest/instancetypes/ec2-instance-quotas.html",
           "kto:sourceType": "official-docs"
         },
         {
-          "dcterms:title": "Amazon EC2 instance types - Amazon Elastic Compute Cloud",
-          "dcterms:publisher": "Amazon Web Services",
-          "schema:url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/instance-types.html",
-          "kto:sourceType": "official-docs"
-        },
-        {
-          "dcterms:title": "Amazon EC2 FAQs",
-          "dcterms:publisher": "Amazon Web Services",
-          "schema:url": "https://aws.amazon.com/ec2/faqs/",
-          "kto:sourceType": "official-docs"
-        },
-        {
           "dcterms:title": "In-Scope AWS Services - AWS Certified Cloud Practitioner (CLF-C02)",
           "dcterms:publisher": "Amazon Web Services",
-          "schema:url": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/clf-02-in-scope-services.html",
+          "schema:url": "https://docs.aws.amazon.com/fr_fr/aws-certification/latest/userguide/clf-02-in-scope-services.html",
           "kto:sourceType": "official-learning"
         },
         {
@@ -6897,6 +6879,18 @@
           "dcterms:publisher": "Amazon Web Services (AWS News Blog)",
           "schema:url": "https://aws.amazon.com/blogs/aws/top-announcements-of-aws-reinvent-2025/",
           "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Introducing Amazon EC2 T9g instances based on Graviton5",
+          "dcterms:publisher": "Amazon Web Services (What's New)",
+          "schema:url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-t9g-instances-ga/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights",
+          "dcterms:publisher": "InfoQ",
+          "schema:url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/",
+          "kto:sourceType": "news"
         }
       ],
       "kto:file": "articles/compute/amazon-ec2.md",
@@ -17394,7 +17388,7 @@
       "skos:definition": "AWS's monitoring and observability service: it collects metrics, logs and traces from AWS resources and applications, evaluates them with alarms, visualizes them on dashboards, and adds application-performance, infrastructure and network monitoring on top.",
       "kto:domain": "governance-and-operations",
       "dcterms:created": "2026-11-08",
-      "kto:verifiedOn": "2026-11-08",
+      "kto:verifiedOn": "2026-12-11",
       "kto:status": "current",
       "prov:wasDerivedFrom": [
         {
@@ -17424,13 +17418,13 @@
         {
           "dcterms:title": "New – High-Resolution Custom Metrics and Alarms for Amazon CloudWatch",
           "dcterms:publisher": "Amazon Web Services (AWS News Blog)",
-          "schema:url": "https://aws.amazon.com/blogs/aws/new-high-resolution-custom-metrics-and-alarms-for-amazon-cloudwatch/",
+          "schema:url": "https://aws.amazon.com/blogs/aws/new-high-resolution-custom-metrics-and-alarms-for-amazon-cloudwatch",
           "kto:sourceType": "official-blog"
         },
         {
-          "dcterms:title": "Amazon CloudWatch Omni: AI-first observability for agents and applications",
-          "dcterms:publisher": "Amazon Web Services (What's New)",
-          "schema:url": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-cloudwatch-omni-ai/",
+          "dcterms:title": "Now on Amazon CloudWatch Omni: collaborative AI-powered observability for your applications",
+          "dcterms:publisher": "Amazon Web Services (AWS News Blog)",
+          "schema:url": "https://aws.amazon.com/blogs/aws/introducing-amazon-cloudwatch-omni-collaborative-ai-powered-observability-for-your-applications/",
           "kto:sourceType": "official-blog"
         },
         {
@@ -17438,6 +17432,12 @@
           "dcterms:publisher": "Amazon Web Services",
           "schema:url": "https://docs.aws.amazon.com/fr_fr/aws-certification/latest/userguide/clf-02-in-scope-services.html",
           "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights",
+          "dcterms:publisher": "InfoQ",
+          "schema:url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/",
+          "kto:sourceType": "news"
         }
       ],
       "kto:file": "articles/governance-and-operations/amazon-cloudwatch.md",
